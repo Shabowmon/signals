@@ -1,5 +1,17 @@
-// Signals data — generated 2026-11-27 — 185 episodes (rolling 3 months)
+// Signals data — generated 2026-11-28 — 184 episodes (rolling 3 months)
 [
+ {
+  "date": "2026-11-28",
+  "source": "Up First",
+  "title": "Congress Investigates NVIDIA, Schools Clash with Google, How to Store Leftovers",
+  "verdict": "RISK",
+  "bullets": [
+   "Congressional lawmakers are launching antitrust and market dominance investigations into NVIDIA's business practices.",
+   "School districts are actively pushing back against mandatory AI integrations in Google products over privacy and utility concerns.",
+   "Regulatory scrutiny on NVIDIA threatens near-term tech sector sentiment, potentially causing stock volatility for investors holding high-flying semiconductor assets over the next year."
+  ],
+  "url": "https://www.npr.org/2026/11/28/nx-s1-6055721/congress-investigates-nvidia-schools-clash-with-google-how-to-store-leftovers"
+ },
  {
   "date": "2026-11-27",
   "source": "Planet Money",
@@ -2193,29 +2205,5 @@
    "Money angle: ag-IP royalty economics; bonus find — compact tomato plants could cut grower costs 25–50%."
   ],
   "url": "https://www.npr.org/transcripts/nx-s1-5947931"
- },
- {
-  "date": "2026-08-27",
-  "source": "Up First",
-  "title": "Trump Midterm Pressure, Meta Settles In Social Media Case, Nepal & Tibet Flash Floods",
-  "verdict": "RISK",
-  "bullets": [
-   "Meta has agreed to a massive settlement of up to $17 billion with states over addictive features in its apps for minors.",
-   "The settlement forces structural platform changes for Facebook and Instagram that may shift ad targeting and user engagement models.",
-   "Parents and advertisers face changing social media dynamics, while Meta absorbs a multi-billion dollar hit impacting its near-term financial flexibility."
-  ],
-  "url": "https://www.npr.org/2026/08/27/nx-s1-5946263/trump-midterm-pressure-meta-settles-in-social-media-case-nepal-tibet-flash-floods"
- },
- {
-  "date": "2026-08-27",
-  "source": "Odd Lots",
-  "title": "Kansas City Fed President Jeffrey Schmid on the First Jackson Hole of the Warsh Era",
-  "verdict": "RISK",
-  "bullets": [
-   "The Federal Reserve navigates high bond yields and persistent inflation under new leadership.",
-   "Baby boomer retirements continue to create structural tightness and shifts within the labor market.",
-   "Bondholders and mortgage borrowers face continued interest rate volatility over the next year."
-  ],
-  "url": "https://omny.fm/shows/odd-lots/kansas-city-fed-president-jeffrey-schmid-on-the-first-jackson-hole-of-the-warsh-era"
  }
 ]
