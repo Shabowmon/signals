@@ -1,5 +1,17 @@
-// Signals data — generated 2026-11-28 — 184 episodes (rolling 3 months)
+// Signals data — generated 2026-11-29 — 181 episodes (rolling 3 months)
 [
+ {
+  "date": "2026-11-29",
+  "source": "Up First",
+  "title": "Teens in Spain are backing the far right. Machismo is fueling the fire",
+  "verdict": "NONE",
+  "bullets": [
+   "Teenage boys in Spain are increasingly supporting far-right political parties.",
+   "The cultural shift is driven by a backlash against progressive policies and the rise of online machismo.",
+   "This is a sociopolitical trend without a direct personal finance or investment angle."
+  ],
+  "url": "https://www.npr.org/2026/11/29/nx-s1-6053985/machismo-fueling-antifeminism-spain-elections"
+ },
  {
   "date": "2026-11-28",
   "source": "Up First",
@@ -2157,53 +2169,5 @@
    "Global consumers and businesses face higher costs for food and energy over the next six to twelve months."
   ],
   "url": "https://www.npr.org/2026/08/29/nx-s1-5946870/super-el-nino-measles-iran-war-stalemate"
- },
- {
-  "date": "2026-08-28",
-  "source": "Planet Money",
-  "title": "Branded fruit: How produce got “Honeycrisp-ified\"",
-  "verdict": "THEME",
-  "bullets": [
-   "Agricultural developers are increasingly patenting and branding produce like Honeycrisp apples and Sugar Bomb tomatoes to command higher retail prices.",
-   "This shift allows growers and breeders to capture premium margins through intellectual property, moving away from commoditized farming.",
-   "Consumers pay higher grocery bills for branded produce, transferring wealth from household budgets to agricultural patent holders and brand owners over the long term."
-  ],
-  "url": "https://www.npr.org/2026/08/28/nx-s1-5947931/tomato-varieties-nixon-apples"
- },
- {
-  "date": "2026-08-28",
-  "source": "Up First",
-  "title": "Nepal-Tibet Flood Rescue, Fed Chair Speech, Kennedy Center Renaming Hearing",
-  "verdict": "RISK",
-  "bullets": [
-   "Federal Reserve Chair Kevin Warsh faces intense market scrutiny as investors await his policy direction on curbing persistent high inflation.",
-   "Markets remain vulnerable to potential hawkish surprises if the Fed signals aggressive action to cool prices.",
-   "Equity and bond investors face near-term volatility and potential valuation contractions if interest rates stay higher for longer throughout late 2026."
-  ],
-  "url": "https://www.npr.org/2026/08/28/nx-s1-5947775/nepal-tibet-flood-rescue-fed-chair-speech-kennedy-center-renaming-hearing"
- },
- {
-  "date": "2026-08-28",
-  "source": "Odd Lots",
-  "title": "Austan Goolsbee Is Worried the Economy Is Overheating",
-  "verdict": "RISK",
-  "bullets": [
-   "Federal Reserve officials worry the U.S. economy is overheating, fueled by high GDP growth driven by AI and data center investments.",
-   "Uncertainty surrounding central bank policy tools and high inflation threaten to trigger unexpected economic shocks.",
-   "Savers and fixed-income investors lose purchasing power if inflation remains sticky, while market volatility rises over the next 12 to 18 months."
-  ],
-  "url": "https://omny.fm/shows/odd-lots/austan-goolsbee-is-worried-the-economy-is-overheating"
- },
- {
-  "date": "2026-08-28",
-  "source": "Planet Money",
-  "title": "Branded fruit: How produce got 'Honeycrisp-ified'",
-  "verdict": "THEME",
-  "bullets": [
-   "The 1970 Plant Variety Protection Act + 1980 Bayh-Dole let breeders own crop genetics: Honeycrisp → $20M+ royalties; Cosmic Crisp → $30M+.",
-   "Playbook: escape the commodity trap via IP or branding; apples may be past saturation, tomatoes have room.",
-   "Money angle: ag-IP royalty economics; bonus find — compact tomato plants could cut grower costs 25–50%."
-  ],
-  "url": "https://www.npr.org/transcripts/nx-s1-5947931"
  }
 ]
