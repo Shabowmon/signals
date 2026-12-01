@@ -1,5 +1,29 @@
-// Signals data — generated 2026-11-29 — 181 episodes (rolling 3 months)
+// Signals data — generated 2026-12-01 — 182 episodes (rolling 3 months)
 [
+ {
+  "date": "2026-11-30",
+  "source": "Up First",
+  "title": "Congress' Busy Week Ahead, Conservatives Win Spain Election, Record Holiday Spending",
+  "verdict": "RISK",
+  "bullets": [
+   "Congress faces a strict deadline to avoid a government shutdown, which could trigger market volatility and disrupt federal services.",
+   "Record holiday spending indicates persistent consumer resilience despite inflation, though high spending on credit may increase household debt risks.",
+   "Retail investors risk unexpected volatility if proposed congressional stock trading restrictions or national security probes impact tech giants like Nvidia over the next few months."
+  ],
+  "url": "https://www.npr.org/2026/11/30/nx-s1-6057832/congress-busy-week-ahead-conservatives-win-spain-election-record-holiday-spending"
+ },
+ {
+  "date": "2026-11-30",
+  "source": "Odd Lots",
+  "title": "Louis-Vincent Gave on the New State of US-China Relations",
+  "verdict": "RISK",
+  "bullets": [
+   "Shifting US-China relations and unpredictable government interventions in corporate governance create severe regulatory volatility for multinational tech firms.",
+   "Presidential bailouts of specific equities set a dangerous precedent that distorts free-market pricing and corporate accountability.",
+   "Investors in mega-cap tech face sudden policy reversals and geopolitical tail risk over the next 12 to 24 months."
+  ],
+  "url": "https://omny.fm/shows/odd-lots/louis-vincent-gave-on-the-new-state-of-us-china-relations"
+ },
  {
   "date": "2026-11-29",
   "source": "Up First",
@@ -2157,17 +2181,5 @@
    "Money angle: labor-market history as context for today's participation and wage dynamics."
   ],
   "url": "https://www.npr.org/transcripts/nx-s1-5948176"
- },
- {
-  "date": "2026-08-29",
-  "source": "Up First",
-  "title": "Super El Niño, Measles, Iran War Stalemate",
-  "verdict": "RISK",
-  "bullets": [
-   "A super El Niño is threatening global weather patterns, potentially driving up agricultural commodity prices and food inflation.",
-   "The ongoing war with Iran creates persistent geopolitical instability, raising energy supply risks and market volatility.",
-   "Global consumers and businesses face higher costs for food and energy over the next six to twelve months."
-  ],
-  "url": "https://www.npr.org/2026/08/29/nx-s1-5946870/super-el-nino-measles-iran-war-stalemate"
  }
 ]
