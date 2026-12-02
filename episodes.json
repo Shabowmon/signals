@@ -1,5 +1,41 @@
-// Signals data — generated 2026-12-01 — 182 episodes (rolling 3 months)
+// Signals data — generated 2026-12-02 — 180 episodes (rolling 3 months)
 [
+ {
+  "date": "2026-12-02",
+  "source": "Planet Money",
+  "title": "Remembering Warren Buffett’s big bet",
+  "verdict": "OPPORTUNITY",
+  "bullets": [
+   "Warren Buffett famously won a million-dollar wager proving that low-cost index funds outperform expensive active hedge funds over the long term.",
+   "High management fees significantly erode returns, making passive indexing the superior strategy for most retail investors.",
+   "Ordinary investors save thousands in fees and gain better long-term compounding by choosing broad market index funds over actively managed funds."
+  ],
+  "url": "https://www.npr.org/2026/12/02/nx-s1-6060870/warren-buffett-obituary-seides-bet-index-hedge"
+ },
+ {
+  "date": "2026-12-02",
+  "source": "Up First",
+  "title": "Nvidia CEO Jensen Huang's Testimony, California Storm, Warren Buffet Remembered",
+  "verdict": "THEME",
+  "bullets": [
+   "Nvidia CEO Jensen Huang faced extensive Capitol Hill questioning, highlighting growing regulatory and national security scrutiny on the tech sector.",
+   "The passing of legendary investor Warren Buffett at age 96 marks the end of an era for value investing.",
+   "Long-term investors must navigate changing market leadership and regulatory headwinds as tech giants face heightened government oversight in the coming years."
+  ],
+  "url": "https://www.npr.org/2026/12/02/nx-s1-6061672/nvidia-ceo-jensen-huangs-testimony-california-storm-warren-buffet-remembered"
+ },
+ {
+  "date": "2026-12-01",
+  "source": "Up First",
+  "title": "Senate Leadership Vote, Jensen Huang On Capitol Hill, Lawmakers Question FAA Head",
+  "verdict": "RISK",
+  "bullets": [
+   "Nvidia faces intense Congressional hearings regarding chip sales and national security concerns surrounding its CEO.",
+   "Increased scrutiny on major semiconductor companies signals potential upcoming regulatory hurdles and compliance costs.",
+   "Long-term investors face regulatory risks if Capitol Hill restricts advanced semiconductor exports over the next year."
+  ],
+  "url": "https://www.npr.org/2026/12/01/nx-s1-6059973/senate-leadership-vote-jensen-huang-on-capitol-hill-lawmakers-question-faa-head"
+ },
  {
   "date": "2026-11-30",
   "source": "Up First",
@@ -2121,65 +2157,5 @@
    "Savers and bondholders face purchasing power erosion and volatility if inflation stays high and the Fed delays action."
   ],
   "url": "https://omny.fm/shows/odd-lots/adam-posen-thinks-things-could-get-very-messy-for-the-fed"
- },
- {
-  "date": "2026-08-31",
-  "source": "Up First",
-  "title": "Trump Venezuela Oil Deal, US & Iran Renew Strikes, House Back From Recess",
-  "verdict": "RISK",
-  "bullets": [
-   "U.S. and Iran have renewed military strikes, raising tensions around the critical Strait of Hormuz.",
-   "Escalating Middle East conflict threatens global energy supplies and could drive up fuel prices.",
-   "Energy consumers and motorists face potential near-term price spikes if shipping lanes or regional production face disruption."
-  ],
-  "url": "https://www.npr.org/2026/08/31/nx-s1-5949893/trump-venezuela-oil-deal-us-iran-renew-strikes-house-back-from-recess"
- },
- {
-  "date": "2026-08-31",
-  "source": "Odd Lots",
-  "title": "Richmond Fed’s Tom Barkin on the Surprisingly Resilient Real Economy",
-  "verdict": "RISK",
-  "bullets": [
-   "Traders price in potential Federal Reserve interest rate hikes following hawkish signals from leadership regarding persistent inflation.",
-   "Rapid AI adoption and the expansion of energy-hungry data centers are shifting local community economies and driving up commodity demand.",
-   "Bond investors and borrowers face increased volatility and higher borrowing costs over the next year as monetary policy tightens."
-  ],
-  "url": "https://omny.fm/shows/odd-lots/richmond-fed-s-tom-barkin-on-the-surprisingly-resilient-real-economy"
- },
- {
-  "date": "2026-08-30",
-  "source": "Planet Money",
-  "title": "Dolly Parton’s “9 to 5,” the true story behind the anthem (bonus)",
-  "verdict": "NONE",
-  "bullets": [
-   "This episode explores the historical origins of Dolly Parton's iconic song '9 to 5' and the real-life women's labor movement that inspired it.",
-   "It looks back at clerical work in the 1960s and 1980s, examining the activism of Boston secretaries who formed the '9to5' organization.",
-   "There is no direct financial advice, actionable market opportunity, specific wealth risk, or macro-trend tied to near-term personal finance."
-  ],
-  "url": "https://www.npr.org/2026/08/30/nx-s1-5948176/dolly-partons-9-to-5-the-true-story-behind-the-anthem-bonus"
- },
- {
-  "date": "2026-08-30",
-  "source": "Up First",
-  "title": "A Wild West revenge tale and the Black roots of cowboy culture",
-  "verdict": "NONE",
-  "bullets": [
-   "This episode profiles country artist Shaboozey and his new concept album.",
-   "The discussion focuses on music, creative inspiration, and the Black roots of cowboy culture.",
-   "There is no financial impact, monetary risk, or actionable investment angle for listeners."
-  ],
-  "url": "https://www.npr.org/2026/08/30/nx-s1-5944447/shaboozey-country-music-cowboy-outlaw-cherie-lee-western"
- },
- {
-  "date": "2026-08-30",
-  "source": "Planet Money",
-  "title": "Dolly Parton's '9 to 5' (bonus)",
-  "verdict": "THEME",
-  "bullets": [
-   "1970s: women's labor-force participation +12M; the 9to5 movement won the Pregnancy Discrimination Act and helped pass FMLA and Lilly Ledbetter.",
-   "Long arc: unionization fell ~25% → ~10%; childcare, harassment, and equal pay remain unresolved.",
-   "Money angle: labor-market history as context for today's participation and wage dynamics."
-  ],
-  "url": "https://www.npr.org/transcripts/nx-s1-5948176"
  }
 ]
