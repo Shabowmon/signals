@@ -1,5 +1,29 @@
-// Signals data — generated 2026-12-02 — 180 episodes (rolling 3 months)
+// Signals data — generated 2026-12-03 — 180 episodes (rolling 3 months)
 [
+ {
+  "date": "2026-12-03",
+  "source": "Up First",
+  "title": "SCOTUS AR-15 Bans, Sean Duffy On Capitol Hill, Nvidia CEO Public Hearing",
+  "verdict": "RISK",
+  "bullets": [
+   "Supreme Court skepticism suggests potential rollbacks of state-level restrictions on AR-15 style rifles.",
+   "Congressional scrutiny over aviation oversight follows a nationwide ground stop and requests for massive infrastructure funding.",
+   "Nvidia faces Senate hearings regarding export controls and national security, posing regulatory risks for AI chip investors over the medium term."
+  ],
+  "url": "https://www.npr.org/2026/12/03/nx-s1-6063343/scotus-ar-15-bans-sean-duffy-on-capitol-hill-nvidia-ceo-public-hearing"
+ },
+ {
+  "date": "2026-12-03",
+  "source": "Odd Lots",
+  "title": "Ezra Klein on Bottlenecks and the AI Boom",
+  "verdict": "RISK",
+  "bullets": [
+   "Advanced AI models could solve complex math problems yet fail to drive broader economic productivity due to physical-world constraints.",
+   "High valuations in the AI trade face downward pressure if promised macroeconomic transformation stalls out.",
+   "Investors betting heavily on near-term enterprise productivity gains from AI risk capital loss over the next few years if physical bottlenecks persist."
+  ],
+  "url": "https://omny.fm/shows/odd-lots/ezra-klein-on-bottlenecks-and-the-ai-boom"
+ },
  {
   "date": "2026-12-02",
   "source": "Planet Money",
@@ -2133,29 +2157,5 @@
    "Money angle: the data-integration franchise keeps expanding across defense, government, and corporates."
   ],
   "url": "https://www.npr.org/transcripts/nx-s1-5953112"
- },
- {
-  "date": "2026-09-01",
-  "source": "Up First",
-  "title": "SCOTUS Allows Ballroom Construction, Army Secretary Resigns, G20 Summit in NC",
-  "verdict": "RISK",
-  "bullets": [
-   "Ongoing military conflict with Iran and leadership churn at the Pentagon create geopolitical instability.",
-   "International economic friction grows as the U.S. pressures G20 allies to tighten sanctions.",
-   "Escalating geopolitical tensions with Iran threaten global energy supplies and risk pushing up oil prices for consumers over the next year."
-  ],
-  "url": "https://www.npr.org/2026/09/01/nx-s1-5951372/scotus-allows-ballroom-construction-army-secretary-resigns-g20-summit-in-nc"
- },
- {
-  "date": "2026-09-01",
-  "source": "Odd Lots",
-  "title": "Adam Posen Thinks Things Could Get Very 'Messy' for the Fed",
-  "verdict": "RISK",
-  "bullets": [
-   "Discussion centers on potential Federal Reserve rate hikes and persistent US inflation challenges.",
-   "Experts analyze threats to central bank independence and shifting Treasury bond market dynamics.",
-   "Savers and bondholders face purchasing power erosion and volatility if inflation stays high and the Fed delays action."
-  ],
-  "url": "https://omny.fm/shows/odd-lots/adam-posen-thinks-things-could-get-very-messy-for-the-fed"
  }
 ]
