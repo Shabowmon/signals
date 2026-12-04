@@ -1,5 +1,29 @@
-// Signals data — generated 2026-12-03 — 180 episodes (rolling 3 months)
+// Signals data — generated 2026-12-04 — 180 episodes (rolling 3 months)
 [
+ {
+  "date": "2026-12-04",
+  "source": "Up First",
+  "title": "Senators Grill Jensen Huang, AI Threat to Encryption, Strait Of Hormuz Fighting",
+  "verdict": "RISK",
+  "bullets": [
+   "Nvidia CEO Jensen Huang confirmed advanced chips are being smuggled into China, risking stricter export controls.",
+   "AI labs found vulnerabilities in encryption technology, threatening digital security infrastructure.",
+   "Businesses and consumers face rising cybersecurity costs and operational disruption as security systems are urgently upgraded over the next year."
+  ],
+  "url": "https://www.npr.org/2026/12/04/nx-s1-6064745/senators-grill-jensen-huang-ai-threat-to-encryption-strait-of-hormuz-fighting"
+ },
+ {
+  "date": "2026-12-04",
+  "source": "Odd Lots",
+  "title": "Bing Gordon on the Gamification of Everything",
+  "verdict": "THEME",
+  "bullets": [
+   "Gaming industry veterans view AI as a major upcoming force for reshaping game development and monetization.",
+   "Gamification strategies continue to influence consumer tech business models, driving high-retention membership ecosystems like Amazon Prime.",
+   "Investors and tech workers should watch how generative AI alters game production costs and labor dynamics over the next few years."
+  ],
+  "url": "https://omny.fm/shows/odd-lots/bing-gordon-on-the-gamification-of-everything"
+ },
  {
   "date": "2026-12-03",
   "source": "Up First",
@@ -2133,29 +2157,5 @@
    "Fixed-income investors risk capital losses on existing bonds as higher yields depress bond prices, while taxpayers face rising national debt servicing costs over the next decade."
   ],
   "url": "https://omny.fm/shows/odd-lots/whats-behind-the-big-surge-in-us-government-bond-yields"
- },
- {
-  "date": "2026-09-02",
-  "source": "Up First",
-  "title": "War In Iran Ramps Up, Trump Pressured By Gas Prices, Massachusetts Primary Results",
-  "verdict": "RISK",
-  "bullets": [
-   "Military conflict in the Strait of Hormuz threatens global energy supply chains and international shipping lanes.",
-   "Escalating geopolitical tensions put upward pressure on crude oil and domestic gasoline prices.",
-   "Drivers and energy consumers face higher fuel costs over the next few months as conflict disrupts Middle East production."
-  ],
-  "url": "https://www.npr.org/2026/09/02/nx-s1-5953592/war-in-iran-ramps-up-trump-pressured-by-gas-prices-massachusetts-primary-results"
- },
- {
-  "date": "2026-09-02",
-  "source": "Planet Money",
-  "title": "Love in the time of Palantir",
-  "verdict": "OPPORTUNITY",
-  "bullets": [
-   "Palantir deep-dive: forward-deployed engineers, audit-logged platforms; customers from the CIA to Airbus (a digital twin cut glitch-tracing from a month to a week).",
-   "Policy tailwind: 1974 Privacy Act barriers are falling — Trump's order ending 'information silos' opened 30–40 federal datasets; ICE locates people in minutes now.",
-   "Money angle: the data-integration franchise keeps expanding across defense, government, and corporates."
-  ],
-  "url": "https://www.npr.org/transcripts/nx-s1-5953112"
  }
 ]
