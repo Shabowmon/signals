@@ -1,5 +1,29 @@
-// Signals data — generated 2026-12-04 — 180 episodes (rolling 3 months)
+// Signals data — generated 2026-12-05 — 180 episodes (rolling 3 months)
 [
+ {
+  "date": "2026-12-05",
+  "source": "Up First",
+  "title": "Trump and Semiconductors, Medicaid Cuts in Boston, Wall Street's New Trading Hours",
+  "verdict": "OPPORTUNITY",
+  "bullets": [
+   "Wall Street exchanges are moving toward 23-hour daily trading, increasing after-hours market access for retail and institutional investors.",
+   "Extended trading windows create potential volatility spikes and new liquidity opportunities during traditional overnight hours.",
+   "Active retail investors and brokerages gain expanded execution windows to trade major U.S. equities nearly around the clock starting soon."
+  ],
+  "url": "https://www.npr.org/2026/12/05/nx-s1-6064890/trump-and-semiconductors-medicaid-cuts-in-boston-wall-streets-new-trading-hours"
+ },
+ {
+  "date": "2026-12-04",
+  "source": "Planet Money",
+  "title": "How Warren Buffett actually got rich",
+  "verdict": "THEME",
+  "bullets": [
+   "The podcast examines historical investment strategies used by Warren Buffett to build legendary wealth.",
+   "It highlights how aggressive capital allocation and deal structuring drive long-term corporate success.",
+   "Long-term investors gain perspective on value investing principles over decades, though no immediate trade is presented."
+  ],
+  "url": "https://www.npr.org/2026/12/04/nx-s1-6065758/warren-buffett-geico-berkshire-hathaway"
+ },
  {
   "date": "2026-12-04",
   "source": "Up First",
@@ -2133,29 +2157,5 @@
    "Money angle: Chevron adding $7B+ over 5 years; oil-services and producers levered to a Venezuelan reopening."
   ],
   "url": "https://www.npr.org/transcripts/nx-s1-5958648"
- },
- {
-  "date": "2026-09-03",
-  "source": "Up First",
-  "title": "Pentagon Exodus Under Hegseth, Venezuela Oil and Democracy, Clancy Trial Deadlocked",
-  "verdict": "NONE",
-  "bullets": [
-   "The podcast discusses political developments including Pentagon leadership changes, US-Venezuela oil deals, and a murder trial.",
-   "None of the news items present actionable financial opportunities, direct wealth risks, or major investable structural themes for individuals.",
-   "General geopolitical news impacts global markets broadly, but lacks a specific, timely money angle for ordinary people right now."
-  ],
-  "url": "https://www.npr.org/2026/09/03/nx-s1-5955302/pentagon-exodus-under-hegseth-venezuela-oil-and-democracy-clancy-trial-deadlocked"
- },
- {
-  "date": "2026-09-03",
-  "source": "Odd Lots",
-  "title": "What's Behind the Big Surge in US Government Bond Yields",
-  "verdict": "RISK",
-  "bullets": [
-   "US government bond yields have surged to their highest levels since 2008, driven by heavy supply and shifting monetary policies.",
-   "Policymakers face difficult choices between shrinking the Federal Reserve's balance sheet and managing surging borrowing costs.",
-   "Fixed-income investors risk capital losses on existing bonds as higher yields depress bond prices, while taxpayers face rising national debt servicing costs over the next decade."
-  ],
-  "url": "https://omny.fm/shows/odd-lots/whats-behind-the-big-surge-in-us-government-bond-yields"
  }
 ]
