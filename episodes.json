@@ -1,5 +1,17 @@
-// Signals data — generated 2026-12-05 — 180 episodes (rolling 3 months)
+// Signals data — generated 2026-12-06 — 178 episodes (rolling 3 months)
 [
+ {
+  "date": "2026-12-06",
+  "source": "Up First",
+  "title": "Can discipline come from a wooden paddle? These schools think so",
+  "verdict": "NONE",
+  "bullets": [
+   "Fifteen US states still legally permit the use of corporal punishment in public schools.",
+   "Some parents sign permission slips allowing schools to use wooden paddles for student discipline.",
+   "This educational policy debate carries no direct financial, investing, or personal money angle for listeners."
+  ],
+  "url": "https://www.npr.org/2026/12/06/nx-s1-6062430/can-discipline-come-from-a-wooden-paddle-these-schools-think-so"
+ },
  {
   "date": "2026-12-05",
   "source": "Up First",
@@ -2121,41 +2133,5 @@
    "Severe Western wildfires have scorched over eight million acres during the current fire season, impacting regional ecosystems."
   ],
   "url": "https://www.npr.org/2026/09/05/nx-s1-5955693/negotiators-to-moscow-and-kyiv-judge-issues-order-on-arch-western-wildfires"
- },
- {
-  "date": "2026-09-04",
-  "source": "Up First",
-  "title": "Midterm Mail-In Voting Starts, IRS Targets DEI In Schools, ICE Officer Charged",
-  "verdict": "RISK",
-  "bullets": [
-   "The IRS is proposing to revoke tax-exempt status for private schools and universities running race-based DEI programs.",
-   "Affected educational institutions face potential retroactive tax liabilities, operational restructuring, and unpredictable legal costs.",
-   "Private schools and universities lose tax exemptions starting as early as 2026, directly increasing institutional tax burdens and tuition costs for families."
-  ],
-  "url": "https://www.npr.org/2026/09/04/nx-s1-5957363/midterm-mail-in-voting-starts-irs-targets-dei-in-schools-ice-officer-charged"
- },
- {
-  "date": "2026-09-04",
-  "source": "Odd Lots",
-  "title": "Why Laser Beams Are the Hottest New Tech in Defense",
-  "verdict": "THEME",
-  "bullets": [
-   "Directed energy weapons and military lasers are transitioning from sci-fi pipedreams to operational battlefield realities.",
-   "Development faces unique supply chain constraints, high technical hurdles, and shifting economic cost-benefit equations.",
-   "Defense contractors and specialized optics component suppliers gain long-term revenue as militaries upgrade missile defense over the next decade."
-  ],
-  "url": "https://omny.fm/shows/odd-lots/why-laser-beams-are-the-hottest-new-tech-in-defense"
- },
- {
-  "date": "2026-09-04",
-  "source": "Planet Money",
-  "title": "Trump drinks Venezuela's milkshake",
-  "verdict": "OPPORTUNITY",
-  "bullets": [
-   "'Biggest oil deal in world history': the US via the Pentagon may take a stake in Venezuela's oil company with 100-yr rights to 17 fields; the White House claims $100B in new investment.",
-   "History rhymes: the 1990s apertura doubled production with foreign capital; Chávez ended it and capacity fell by two-thirds. Oil fields decline 10–11%/yr without investment.",
-   "Money angle: Chevron adding $7B+ over 5 years; oil-services and producers levered to a Venezuelan reopening."
-  ],
-  "url": "https://www.npr.org/transcripts/nx-s1-5958648"
  }
 ]
