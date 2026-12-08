@@ -1,5 +1,29 @@
-// Signals data — generated 2026-12-06 — 178 episodes (rolling 3 months)
+// Signals data — generated 2026-12-08 — 178 episodes (rolling 3 months)
 [
+ {
+  "date": "2026-12-07",
+  "source": "Up First",
+  "title": "Eisenkot's Emergency Government, Schumer's Last Term, Nvidia And Trump Administration",
+  "verdict": "RISK",
+  "bullets": [
+   "Congressional investigations and potential policy shifts regarding Nvidia's AI chip sales to China could disrupt tech sector revenues.",
+   "A looming government funding deadline threatens a federal shutdown, introducing broader economic and market volatility.",
+   "Tech investors and federal contractors risk near-term stock and budget turbulence as trade restrictions and funding bills evolve over coming weeks."
+  ],
+  "url": "https://www.npr.org/2026/12/07/nx-s1-6067813/eisenkots-emergency-government-schumers-last-term-nvidia-and-trump-administration"
+ },
+ {
+  "date": "2026-12-07",
+  "source": "Odd Lots",
+  "title": "Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography",
+  "verdict": "RISK",
+  "bullets": [
+   "Advances in AI and quantum computing are exposing severe vulnerabilities in current cryptographic systems.",
+   "Major tech giants and the NSA are urgently pushing for a massive migration to post-quantum cryptography.",
+   "Holders of digital assets and users of legacy encrypted systems face potential security breaches and data theft over the next decade."
+  ],
+  "url": "https://omny.fm/shows/odd-lots/why-everyone-is-sounding-the-alarm-about-post-quantum-cryptography"
+ },
  {
   "date": "2026-12-06",
   "source": "Up First",
@@ -2109,29 +2133,5 @@
    "No direct financial opportunity, risk, or macroeconomic money angle is presented."
   ],
   "url": "https://www.npr.org/2026/09/06/nx-s1-5957986/from-spf-to-skin-color-sunscreens-effectiveness-is-complicated"
- },
- {
-  "date": "2026-09-05",
-  "source": "Planet Money",
-  "title": "Trump drinks Venezuela’s milkshake",
-  "verdict": "RISK",
-  "bullets": [
-   "President Trump announced a controversial deal giving the U.S. control of massive Venezuelan oil reserves.",
-   "Past nationalization cycles show extreme political and legal hazards for foreign operators entering Venezuela.",
-   "Major oil companies and investors face asset seizure risks if political regimes shift over the next decade."
-  ],
-  "url": "https://www.npr.org/2026/09/04/nx-s1-5958648/us-venezuela-oil-deal-reserves-trump"
- },
- {
-  "date": "2026-09-05",
-  "source": "Up First",
-  "title": "Negotiators to Moscow and Kyiv, Judge Issues Order on Arch, Western Wildfires",
-  "verdict": "NONE",
-  "bullets": [
-   "U.S. envoys traveled to Moscow and Kyiv to discuss potential efforts to end the ongoing war in Ukraine.",
-   "Legal and administrative battles continue regarding the controversial construction of a triumphal arch near Arlington National Cemetery.",
-   "Severe Western wildfires have scorched over eight million acres during the current fire season, impacting regional ecosystems."
-  ],
-  "url": "https://www.npr.org/2026/09/05/nx-s1-5955693/negotiators-to-moscow-and-kyiv-judge-issues-order-on-arch-western-wildfires"
  }
 ]
