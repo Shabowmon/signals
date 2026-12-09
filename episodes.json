@@ -1,5 +1,17 @@
-// Signals data — generated 2026-12-08 — 178 episodes (rolling 3 months)
+// Signals data — generated 2026-12-09 — 178 episodes (rolling 3 months)
 [
+ {
+  "date": "2026-12-08",
+  "source": "Up First",
+  "title": "Trump Arch And TikTok Settlement, SCOTUS Arizona Voting Laws, Kennedy Center Honors",
+  "verdict": "THEME",
+  "bullets": [
+   "President Trump plans to fund a Washington DC triumphal arch using a $300 million TikTok privacy settlement.",
+   "The funding mechanism faces legal hurdles and promised congressional investigations once Democrats take control in January.",
+   "Federal policy shifts and legal battles over corporate settlements and infrastructure funding impact government spending priorities over the next year."
+  ],
+  "url": "https://www.npr.org/2026/12/08/nx-s1-6069095/trump-arch-and-tiktok-settlement-scotus-arizona-voting-laws-kennedy-center-honors"
+ },
  {
   "date": "2026-12-07",
   "source": "Up First",
@@ -2121,17 +2133,5 @@
    "Does not provide a personal money-making opportunity, specific risk to retail wealth, or actionable financial trend."
   ],
   "url": "https://omny.fm/shows/odd-lots/why-money-launderers-love-100-bills"
- },
- {
-  "date": "2026-09-06",
-  "source": "Up First",
-  "title": "From SPF to skin color, sunscreen’s effectiveness is complicated",
-  "verdict": "NONE",
-  "bullets": [
-   "Discusses the science and effectiveness of sunscreen across different skin types.",
-   "Explores updated health guidance and new ingredients in sun protection.",
-   "No direct financial opportunity, risk, or macroeconomic money angle is presented."
-  ],
-  "url": "https://www.npr.org/2026/09/06/nx-s1-5957986/from-spf-to-skin-color-sunscreens-effectiveness-is-complicated"
  }
 ]
