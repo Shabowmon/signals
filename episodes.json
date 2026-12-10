@@ -1,5 +1,41 @@
-// Signals data — generated 2026-12-09 — 178 episodes (rolling 3 months)
+// Signals data — generated 2026-12-10 — 179 episodes (rolling 3 months)
 [
+ {
+  "date": "2026-12-09",
+  "source": "Planet Money",
+  "title": "The most important number in the economy is acting weird right now",
+  "verdict": "RISK",
+  "bullets": [
+   "The 10-year Treasury rate, a crucial benchmark for long-term borrowing, recently hit two-decade highs, signaling broader economic shifts.",
+   "Elevated Treasury yields directly drive up borrowing costs for mortgages, car loans, and student debt across the board.",
+   "Homebuyers, borrowers, and debt-reliant consumers face higher monthly payments and reduced purchasing power over the next decade."
+  ],
+  "url": "https://www.npr.org/2026/12/09/nx-s1-6069798/10-year-treasury-interest-rates"
+ },
+ {
+  "date": "2026-12-09",
+  "source": "Up First",
+  "title": "Nvidia Chip Smuggling, SCOTUS Third Country Deportations, Fed Interest Rates",
+  "verdict": "RISK",
+  "bullets": [
+   "Federal indictments reveal ongoing illegal smuggling networks attempting to route advanced AI chips to China, highlighting intense geopolitical technology curbs.",
+   "The Federal Reserve is expected to raise interest rates to combat stubborn inflation, compounding financial pressure on consumers.",
+   "Consumers holding variable credit card debt will face higher monthly interest expenses starting immediately as the Fed rate hike takes effect."
+  ],
+  "url": "https://www.npr.org/2026/12/09/nx-s1-6070438/nvidia-chip-smuggling-scotus-third-country-deportations-fed-interest-rates"
+ },
+ {
+  "date": "2026-12-09",
+  "source": "Odd Lots",
+  "title": "The 'Humongous' Ramifications of the Jensen Huang Hearings in DC",
+  "verdict": "RISK",
+  "bullets": [
+   "Nvidia faces intense Washington scrutiny following conflicting statements from leadership during Senate hearings.",
+   "Growing political focus on the AI sector signals potential upcoming regulatory hurdles and antitrust actions.",
+   "AI hardware investors face heightened policy volatility and regulatory risk over the next 12 to 24 months."
+  ],
+  "url": "https://omny.fm/shows/odd-lots/the-humongous-ramifications-of-the-jensen-hearings-in-dc"
+ },
  {
   "date": "2026-12-08",
   "source": "Up First",
@@ -2109,29 +2145,5 @@
    "Exporters and manufacturing companies lose profit margins immediately as higher tariffs take effect through the coming months."
   ],
   "url": "https://www.npr.org/2026/09/08/nx-s1-5960993/canadas-retaliatory-tariffs-on-us-trumpapalooza-convention-miami-cargo-plane-crash"
- },
- {
-  "date": "2026-09-07",
-  "source": "Up First",
-  "title": "Miami Plane Crash, Witkoff & Kushner Visit Ukraine, Far-Right AfD Wins In Germany",
-  "verdict": "NONE",
-  "bullets": [
-   "The episode covers breaking news including a cargo plane crash in Miami, diplomatic visits to Ukraine, and regional election results in Germany.",
-   "These geopolitical and domestic news events do not provide actionable financial insights, direct investment risks, or structural economic themes.",
-   "No concrete money angle is present as the content focuses entirely on general current events and political developments."
-  ],
-  "url": "https://www.npr.org/2026/09/07/nx-s1-5960265/miami-plane-crash-witkoff-kushner-visit-ukraine-far-right-afd-wins-in-germany"
- },
- {
-  "date": "2026-09-07",
-  "source": "Odd Lots",
-  "title": "Why Money Launderers Love $100 Bills",
-  "verdict": "NONE",
-  "bullets": [
-   "Discussion focuses on the mechanics of global money laundering and the continued high demand for physical $100 bills.",
-   "Explores how criminal enterprises and cartels utilize parallel financial systems and trade-based laundering.",
-   "Does not provide a personal money-making opportunity, specific risk to retail wealth, or actionable financial trend."
-  ],
-  "url": "https://omny.fm/shows/odd-lots/why-money-launderers-love-100-bills"
  }
 ]
