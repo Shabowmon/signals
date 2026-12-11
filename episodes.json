@@ -1,5 +1,41 @@
-// Signals data — generated 2026-12-10 — 179 episodes (rolling 3 months)
+// Signals data — generated 2026-12-11 — 181 episodes (rolling 3 months)
 [
+ {
+  "date": "2026-12-10",
+  "source": "Up First",
+  "title": "Stephen A. Smith on politics, sports and his relationship with Trump | Newsmakers",
+  "verdict": "NONE",
+  "bullets": [
+   "Stephen A. Smith discusses his broadcasting career, media strategy, and views on politics.",
+   "He confirms he will not run for president after previously teasing a potential campaign.",
+   "The episode contains no financial insights, investment strategies, or direct money angles for listeners."
+  ],
+  "url": "21f05ba6-ede4-45b1-b4aa-0623b91ab4cc"
+ },
+ {
+  "date": "2026-12-10",
+  "source": "Up First",
+  "title": "Government Funding Showdown, Interest Rates and Inflation, New Israeli Government",
+  "verdict": "RISK",
+  "bullets": [
+   "The Federal Reserve raised interest rates and signaled additional hikes ahead as inflation remains stubbornly high despite executive pressure.",
+   "Senate Republicans moved toward a narrower funding bill to avert an imminent government shutdown.",
+   "Borrowers and holders of variable-rate debt face rising interest expenses and tighter credit conditions over the coming year."
+  ],
+  "url": "https://www.npr.org/2026/12/10/nx-s1-6071484/government-funding-showdown-interest-rates-and-inflation-new-israeli-government"
+ },
+ {
+  "date": "2026-12-10",
+  "source": "Odd Lots",
+  "title": "How Bloomberg Economics Built a Totally New Way to Track Inflation",
+  "verdict": "THEME",
+  "bullets": [
+   "Bloomberg Economics created an alternative inflation index using granular data sources like USDA surveys and rental listings to track price trends.",
+   "This new tracking method exposes discrepancies between official government inflation metrics and ground-level economic realities.",
+   "Economists and fixed-income investors gain better early visibility into inflation inflection points, helping them position portfolios ahead of official CPI releases."
+  ],
+  "url": "https://omny.fm/shows/odd-lots/how-bloomberg-economics-built-a-totally-new-way-to-track-inflation"
+ },
  {
   "date": "2026-12-09",
   "source": "Planet Money",
@@ -2133,17 +2169,5 @@
    "Energy consumers face oil price volatility and supply shocks as Middle East tensions directly threaten petroleum transport infrastructure."
   ],
   "url": "https://www.npr.org/2026/09/09/nx-s1-5962642/us-strikes-iran-oil-tankers-israeli-settlements-sanctions-smithsonian-head-retires"
- },
- {
-  "date": "2026-09-08",
-  "source": "Up First",
-  "title": "Canada's Retaliatory Tariffs On US, Trumpapalooza Convention, Miami Cargo Plane Crash",
-  "verdict": "RISK",
-  "bullets": [
-   "Canada has enacted retaliatory tariffs on approximately $20 billion worth of U.S. goods following the collapse of trade talks.",
-   "These escalating trade duties threaten cross-border supply chains and increase cost pressures for export-heavy American industries.",
-   "Exporters and manufacturing companies lose profit margins immediately as higher tariffs take effect through the coming months."
-  ],
-  "url": "https://www.npr.org/2026/09/08/nx-s1-5960993/canadas-retaliatory-tariffs-on-us-trumpapalooza-convention-miami-cargo-plane-crash"
  }
 ]
