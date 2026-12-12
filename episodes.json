@@ -1,5 +1,41 @@
-// Signals data — generated 2026-12-11 — 181 episodes (rolling 3 months)
+// Signals data — generated 2026-12-12 — 180 episodes (rolling 3 months)
 [
+ {
+  "date": "2026-12-12",
+  "source": "Planet Money",
+  "title": "Beach houses are falling into the ocean. And you’re paying for it",
+  "verdict": "RISK",
+  "bullets": [
+   "FEMA flood insurance creates perverse incentives that encourage coastal homeowners to abandon collapsing properties rather than mitigate losses.",
+   "Taxpayers nationwide subsidize expensive beachfront real estate cleanups and repeated payouts through subsidized federal disaster programs.",
+   "Coastal property owners and taxpayers face rising financial losses and potential insurance cost spikes over the next decade."
+  ],
+  "url": "https://www.npr.org/2026/12/11/nx-s1-6076356/beach-houses-homes-collapse-sea-level-rise-fema-nfip"
+ },
+ {
+  "date": "2026-12-11",
+  "source": "Up First",
+  "title": "Israel's New Prime Minister, Nvidia House Intelligence Hearing, Wall Street Selloff",
+  "verdict": "RISK",
+  "bullets": [
+   "A broad Wall Street selloff has been triggered by growing concerns over the artificial intelligence industry, persistent inflation, and rising interest rates.",
+   "Investors are shifting capital away from risk assets and moving into safer havens as market volatility intensifies.",
+   "Stock market investors and tech sector shareholders face potential portfolio losses and higher borrowing costs over the coming months as macroeconomic pressures mount."
+  ],
+  "url": "https://www.npr.org/2026/12/11/nx-s1-6072949/israels-new-prime-minister-nvidia-house-intelligence-hearing-wall-street-selloff"
+ },
+ {
+  "date": "2026-12-11",
+  "source": "Odd Lots",
+  "title": "How Expropriation Is Creating a New Age of State Capitalism",
+  "verdict": "RISK",
+  "bullets": [
+   "Governments are increasingly seizing foreign-owned corporate assets and technological infrastructure under national security justifications.",
+   "Cross-border investments face heightened geopolitical seizure risks as state capitalism and economic nationalism accelerate globally.",
+   "Multinational investors with exposure to politically sensitive sectors risk sudden capital loss and asset expropriation over the next decade."
+  ],
+  "url": "https://omny.fm/shows/odd-lots/how-expropriation-is-creating-a-new-age-of-state-capitalism"
+ },
  {
   "date": "2026-12-10",
   "source": "Up First",
@@ -2121,53 +2157,5 @@
    "Money angle: the episode's warning — Wall Street is rediscovering the exotic mortgages behind the last crisis."
   ],
   "url": "https://www.npr.org/transcripts/nx-s1-5966574"
- },
- {
-  "date": "2026-09-10",
-  "source": "Up First",
-  "title": "Trump Convention Speech, Missouri Contempt And Redistricting, Apple's Foldable iPhone",
-  "verdict": "OPPORTUNITY",
-  "bullets": [
-   "Apple unveiled its first foldable iPhone priced around $2,000, representing a major hardware redesign.",
-   "Early adoption of high-priced premium smartphones can signal shifts in consumer tech spending trends.",
-   "Apple suppliers and high-end hardware component manufacturers stand to gain revenue over the next 12 months."
-  ],
-  "url": "https://www.npr.org/2026/09/10/nx-s1-5964659/trump-convention-speech-missouri-contempt-and-redistricting-apples-foldable-iphone"
- },
- {
-  "date": "2026-09-10",
-  "source": "Odd Lots",
-  "title": "The Rise of Organized Retail Crime at Big Box Stores",
-  "verdict": "RISK",
-  "bullets": [
-   "Organized retail crime and inventory shrink are forcing major big box stores to lock up merchandise and alter store layouts.",
-   "These security measures degrade the in-store customer experience, potentially accelerating the shift toward online-only retail shopping.",
-   "Retail investors and supply chain operators face persistent margin compression and higher security overhead over the next 1 to 3 years."
-  ],
-  "url": "https://omny.fm/shows/odd-lots/the-rise-of-organized-retail-crime-at-big-box-stores"
- },
- {
-  "date": "2026-09-09",
-  "source": "Planet Money",
-  "title": "Cost-cutting, quiet guilt and the inflation generation",
-  "verdict": "RISK",
-  "bullets": [
-   "Stuck inflation and stagnant job turnover create a disconnect between macroeconomic data and household financial stress.",
-   "A new generation of consumers is permanently altering spending habits to become hyper cost-conscious due to ongoing economic pressure.",
-   "Ordinary workers risk prolonged income stagnation over the next few years as low job mobility limits wage growth."
-  ],
-  "url": "https://www.npr.org/2026/09/09/nx-s1-5961504/economy-coupon-inflation-retirement-wages"
- },
- {
-  "date": "2026-09-09",
-  "source": "Up First",
-  "title": "US Strikes Iran Oil Tankers, Israeli Settlements Sanctions, Smithsonian Head Retires",
-  "verdict": "RISK",
-  "bullets": [
-   "The U.S. military destroyed eight Iranian oil tankers, escalating conflict in the Persian Gulf region.",
-   "Western nations are restricting trade with Israeli settlements, signaling potential geopolitical trade disruptions.",
-   "Energy consumers face oil price volatility and supply shocks as Middle East tensions directly threaten petroleum transport infrastructure."
-  ],
-  "url": "https://www.npr.org/2026/09/09/nx-s1-5962642/us-strikes-iran-oil-tankers-israeli-settlements-sanctions-smithsonian-head-retires"
  }
 ]
