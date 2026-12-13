@@ -1,5 +1,17 @@
-// Signals data — generated 2026-12-12 — 180 episodes (rolling 3 months)
+// Signals data — generated 2026-12-13 — 181 episodes (rolling 3 months)
 [
+ {
+  "date": "2026-12-12",
+  "source": "Up First",
+  "title": "Congress Averts Shutdown, State Agencies Cyberattacks, Changes to Retirement Accounts",
+  "verdict": "RISK",
+  "bullets": [
+   "Congress averted a government shutdown by passing a stopgap funding bill extending federal financing through mid-March.",
+   "State agencies face growing cybersecurity threats from hackers targeting critical systems like unemployment insurance and payroll.",
+   "Savers face higher portfolio risks as the Department of Labor lowers guardrails allowing riskier private assets into retirement accounts over the next few years."
+  ],
+  "url": "https://www.npr.org/2026/12/12/nx-s1-6075893/congress-averts-shutdown-state-agencies-cyberattacks-changes-to-retirement-accounts"
+ },
  {
   "date": "2026-12-12",
   "source": "Planet Money",
