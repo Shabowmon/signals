@@ -1,5 +1,17 @@
-// Signals data — generated 2026-12-13 — 181 episodes (rolling 3 months)
+// Signals data — generated 2026-12-14 — 179 episodes (rolling 3 months)
 [
+ {
+  "date": "2026-12-13",
+  "source": "Up First",
+  "title": "More Americans are dying from heat. NPR finds the U.S. underestimates the number",
+  "verdict": "THEME",
+  "bullets": [
+   "Official U.S. government statistics severely underestimate annual heat-related deaths, counting only a fraction of the actual toll.",
+   "Investigative research reveals that approximately 9,000 Americans die from heat yearly, highlighting systemic public health data gaps.",
+   "State and local governments will likely face rising pressure to fund urban cooling infrastructure and upgrade emergency medical response over the next decade."
+  ],
+  "url": "https://www.npr.org/2026/12/13/nx-s1-6075591/more-americans-are-dying-from-heat-npr-finds-the-u-s-underestimates-the-number"
+ },
  {
   "date": "2026-12-12",
   "source": "Up First",
@@ -2133,41 +2145,5 @@
    "Mining equities and physical copper holders stand to gain significantly as prices climb over the next decade."
   ],
   "url": "https://omny.fm/shows/odd-lots/robert-friedland-on-the-worlds-monumental-shortage-of-copper"
- },
- {
-  "date": "2026-09-11",
-  "source": "Up First",
-  "title": "Remembering 9/11, Republican Midterm Convention Wraps, SCOTUS Missouri Redistricting",
-  "verdict": "NONE",
-  "bullets": [
-   "The episode covers the 25-year remembrance of the September 11 attacks.",
-   "It discusses the conclusion of the Republican midterm convention and related political updates.",
-   "It reports on a Supreme Court decision regarding Missouri's congressional redistricting map."
-  ],
-  "url": "https://www.npr.org/2026/09/11/nx-s1-5966366/remembering-9-11-republican-midterm-convention-wraps-scotus-missouri-redistricting"
- },
- {
-  "date": "2026-09-11",
-  "source": "Odd Lots",
-  "title": "Why Bridgewater's CIO Says AI's Human Extinction Risk Is Real",
-  "verdict": "RISK",
-  "bullets": [
-   "Bridgewater predicts artificial intelligence could displace up to 18 percent of United States jobs within five years.",
-   "The firm's chief investment officer proposes a 'token tax' to help mitigate widespread labor displacement caused by automation.",
-   "Workers in vulnerable white-collar and administrative roles face potential income loss over the next five years as AI capabilities expand."
-  ],
-  "url": "https://omny.fm/shows/odd-lots/why-bridgewaters-cio-says-ais-human-extinction-risk-is-real"
- },
- {
-  "date": "2026-09-11",
-  "source": "Planet Money",
-  "title": "The loan at the heart of a new foreclosure crisis",
-  "verdict": "RISK",
-  "bullets": [
-   "DSCR landlord loans: no income verification, underwritten on credit score + appraised rent — a post-2008 NINJA workaround. Originations: ~$20B (2021) → ~$50B (2025).",
-   "Baltimore case: ~$100M borrowed across 700+ rowhomes by 2 out-of-town investors; the portfolio collapsed into foreclosure; suspected inflated appraisals; FBI investigating.",
-   "Money angle: the episode's warning — Wall Street is rediscovering the exotic mortgages behind the last crisis."
-  ],
-  "url": "https://www.npr.org/transcripts/nx-s1-5966574"
  }
 ]
