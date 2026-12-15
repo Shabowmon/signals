@@ -1,5 +1,41 @@
-// Signals data — generated 2026-12-14 — 179 episodes (rolling 3 months)
+// Signals data — generated 2026-12-15 — 179 episodes (rolling 3 months)
 [
+ {
+  "date": "2026-12-15",
+  "source": "Up First",
+  "title": "Trump Xi Meeting At G20, Comey Prosecution Fails Again, SCOTUS Ten Commandments",
+  "verdict": "NONE",
+  "bullets": [
+   "The episode covers geopolitical summits, federal criminal case dismissals, and Supreme Court legal declinations.",
+   "None of the discussed news items present direct personal finance opportunities, immediate wealth risks, or actionable economic trends.",
+   "No direct money angle exists for ordinary citizens regarding these political and legal headlines."
+  ],
+  "url": "https://www.npr.org/2026/12/15/nx-s1-6079599/trump-xi-meeting-at-g20-comey-prosecution-fails-again-scotus-ten-commandments"
+ },
+ {
+  "date": "2026-12-14",
+  "source": "Up First",
+  "title": "Trump's G20 At Doral, Congress' Unfinished Business, WH Hearing On Fed Governor Cook",
+  "verdict": "RISK",
+  "bullets": [
+   "Political conflict surrounding Federal Reserve leadership threatens central bank independence and could trigger financial market volatility.",
+   "Bipartisan scrutiny over AI chip export controls creates policy uncertainty for the technology and semiconductor sectors.",
+   "Investors face potential market turbulence and policy shifts as political battles over monetary policy and trade unfold in the near term."
+  ],
+  "url": "https://www.npr.org/2026/12/14/nx-s1-6077990/trumps-g20-at-doral-congress-unfinished-business-wh-hearing-on-fed-governor-cook"
+ },
+ {
+  "date": "2026-12-14",
+  "source": "Odd Lots",
+  "title": "Lina Khan on the Right Way to Regulate AI",
+  "verdict": "RISK",
+  "bullets": [
+   "Lina Khan discusses the regulatory landscape for artificial intelligence and its broader economic impacts.",
+   "Policymakers are ramping up efforts to establish strict guardrails and antitrust oversight for big tech companies.",
+   "Tech investors and infrastructure suppliers risk steep losses if an AI market correction or bubble burst occurs over the next few years."
+  ],
+  "url": "https://omny.fm/shows/odd-lots/lina-khan-on-the-right-way-to-regulate-ai"
+ },
  {
   "date": "2026-12-13",
   "source": "Up First",
@@ -2109,41 +2145,5 @@
    "Money angle: the most concrete AI-safety event yet — regulatory overhang for the AI trade; any slowdown hits capability timelines and capex narratives."
   ],
   "url": "https://podscripts.co/podcasts/odd-lots/openai-president-greg-brockman-on-doing-business-in-the-wake-of-hugging-face"
- },
- {
-  "date": "2026-09-13",
-  "source": "Up First",
-  "title": "The Clancy trial and a split over postpartum psychosis",
-  "verdict": "NONE",
-  "bullets": [
-   "The episode covers a high-profile murder trial and the legal and medical discussions surrounding postpartum psychosis.",
-   "There are no financial insights, market implications, or personal finance takeaways discussed in the program.",
-   "This legal proceeding has no direct impact on personal wealth, investments, or financial decision-making."
-  ],
-  "url": "https://www.npr.org/2026/09/13/nx-s1-5965890/the-clancy-trial-and-a-split-over-postpartum-psychosis"
- },
- {
-  "date": "2026-09-12",
-  "source": "Up First",
-  "title": "BRICS Summit in India, Amazon Air Plane Crash, Federal Film Tax Bill",
-  "verdict": "RISK",
-  "bullets": [
-   "Amazon cargo jet crash in Miami raises serious safety culture concerns for the company's air logistics.",
-   "Congress considers new federal tax incentives aimed at keeping domestic film production in the United States.",
-   "Logistics investors and retail shareholders risk potential regulatory scrutiny and operational slowdowns starting immediately."
-  ],
-  "url": "https://www.npr.org/2026/09/12/nx-s1-5964836/brics-summit-in-india-amazon-air-plane-crash-federal-film-tax-bill"
- },
- {
-  "date": "2026-09-12",
-  "source": "Odd Lots",
-  "title": "Robert Friedland on the World's Monumental Shortage of Copper",
-  "verdict": "OPPORTUNITY",
-  "bullets": [
-   "Global copper demand is surging due to data centers, electric vehicles, and worldwide reindustrialization.",
-   "Geopolitical trade wars and resource nationalism are creating severe supply constraints and expected US tariffs on refined metal.",
-   "Mining equities and physical copper holders stand to gain significantly as prices climb over the next decade."
-  ],
-  "url": "https://omny.fm/shows/odd-lots/robert-friedland-on-the-worlds-monumental-shortage-of-copper"
  }
 ]
