@@ -1,5 +1,29 @@
-// Signals data — generated 2026-12-16 — 179 episodes (rolling 3 months)
+// Signals data — generated 2026-12-17 — 180 episodes (rolling 3 months)
 [
+ {
+  "date": "2026-12-17",
+  "source": "Up First",
+  "title": "Lutnick Testifies On Capitol Hill, Trump Vetoes Epstein Bill, SCOTUS E. Jean Carroll",
+  "verdict": "OPPORTUNITY",
+  "bullets": [
+   "Commerce Secretary Howard Lutnick is facing strict bipartisan scrutiny regarding AI chip export restrictions and US technology access for China.",
+   "Stricter export controls or enforcement changes could create volatility and strategic entry points for domestic semiconductor manufacturers.",
+   "Semiconductor investors and AI supply chain participants could see altered valuations as policy shifts impact export revenues over the next year."
+  ],
+  "url": "https://www.npr.org/2026/12/17/nx-s1-6082276/lutnick-testifies-on-capitol-hill-trump-vetoes-epstein-bill-scotus-e-jean-carroll"
+ },
+ {
+  "date": "2026-12-17",
+  "source": "Odd Lots",
+  "title": "What a Major Compute Buyer Is Seeing in the Market Right Now",
+  "verdict": "THEME",
+  "bullets": [
+   "Cloud infrastructure aggregators are emerging to simplify GPU access for AI builders.",
+   "The secondary GPU rental market is fragmenting, resembling traditional freight brokerages.",
+   "Investors and AI startups face fluctuating compute costs as neoclouds compete for hardware over the next few years."
+  ],
+  "url": "https://omny.fm/shows/odd-lots/how-modal-is-building-cloud-infrastructure-for-ai-compute"
+ },
  {
   "date": "2026-12-16",
   "source": "Planet Money",
@@ -2133,17 +2157,5 @@
    "Borrowers face higher debt servicing costs immediately as the Fed acts to counter war-induced inflation."
   ],
   "url": "https://www.npr.org/2026/09/16/nx-s1-5970932/federal-reserve-interest-rates-reports-reveal-iran-war-costs-kennedy-center-closure"
- },
- {
-  "date": "2026-09-15",
-  "source": "Up First",
-  "title": "Trump Downplays AI Risks, SCOTUS Mail-In Voting Ruling, Kennedy Center Bankruptcy",
-  "verdict": "THEME",
-  "bullets": [
-   "President Trump has dismissed extreme AI safety warnings, framing artificial intelligence development strictly as a geopolitical race against China.",
-   "The Supreme Court rejected new postal service ballot requirements, preserving current mail-in voting rules for ongoing state elections.",
-   "Institutional funding strain continues as the Kennedy Center faces bankruptcy, highlighting risks for non-profit and cultural real estate financing over the next year."
-  ],
-  "url": "https://www.npr.org/2026/09/15/nx-s1-5969393/trump-downplays-ai-risks-scotus-mail-in-voting-ruling-kennedy-center-bankruptcy"
  }
 ]
