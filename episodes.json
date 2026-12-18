@@ -1,5 +1,29 @@
-// Signals data — generated 2026-12-17 — 180 episodes (rolling 3 months)
+// Signals data — generated 2026-12-18 — 180 episodes (rolling 3 months)
 [
+ {
+  "date": "2026-12-18",
+  "source": "Up First",
+  "title": "Lutnick Shifts Blame For Chip Smuggling, Epstein Veto Override, Mangione Sentencing",
+  "verdict": "RISK",
+  "bullets": [
+   "Lawmakers are expanding investigations into AI chip smuggling to China, putting semiconductor supply chains under intense regulatory scrutiny.",
+   "Strict export enforcement and potential fallout could impact major chipmakers like Nvidia and disrupt broader tech sector valuations.",
+   "Semiconductor investors face regulatory volatility and potential export restriction losses as U.S. oversight tightens over the coming months."
+  ],
+  "url": "https://www.npr.org/2026/12/18/nx-s1-6084783/lutnick-shifts-blame-for-chip-smuggling-epstein-veto-override-mangione-sentencing"
+ },
+ {
+  "date": "2026-12-18",
+  "source": "Odd Lots",
+  "title": "Goldman's Hatzius and Snider on What Stocks and the Economy Will Do in 2027",
+  "verdict": "RISK",
+  "bullets": [
+   "Wall Street giants Goldman Sachs and JPMorgan are cutting growth forecasts and lowering S&P 500 targets for 2027.",
+   "Increased market volatility and potential risks surrounding the AI trade threaten sustained equity gains.",
+   "Investors face heightened portfolio risk and potential drawdown in 2027 if lower growth and cooling inflation materialize as forecasted."
+  ],
+  "url": "https://omny.fm/shows/odd-lots/goldmans-hatzius-and-snider-on-what-stocks-and-the-economy-will-do-in-2027"
+ },
  {
   "date": "2026-12-17",
   "source": "Up First",
@@ -2133,29 +2157,5 @@
    "Interesting, not actionable — honest none."
   ],
   "url": "https://www.tapesearch.com/podcast/odd-lots/1056200096"
- },
- {
-  "date": "2026-09-16",
-  "source": "Planet Money",
-  "title": "How investing is getting riskier (Two Indicators)",
-  "verdict": "RISK",
-  "bullets": [
-   "Margin borrowing has hit an all-time high of over $1.5 trillion, raising concerns about potential market crashes.",
-   "Over half of Gen Z investors are treating sports gambling like investing, often leading to long-term financial losses.",
-   "Young retail investors and leveraged traders risk severe portfolio drawdowns if regulatory crackdowns or market corrections occur soon."
-  ],
-  "url": "https://www.npr.org/2026/09/16/nx-s1-5970391/margin-calls-sports-betting-investing"
- },
- {
-  "date": "2026-09-16",
-  "source": "Up First",
-  "title": "Federal Reserve Interest Rates, Reports Reveal Iran War Costs, Kennedy Center Closure",
-  "verdict": "RISK",
-  "bullets": [
-   "The Federal Reserve is expected to raise interest rates for the first time in three years, driven by inflation from the Iran war.",
-   "War costs exceeding $30 billion are straining U.S. military resources and increasing broader economic pressures.",
-   "Borrowers face higher debt servicing costs immediately as the Fed acts to counter war-induced inflation."
-  ],
-  "url": "https://www.npr.org/2026/09/16/nx-s1-5970932/federal-reserve-interest-rates-reports-reveal-iran-war-costs-kennedy-center-closure"
  }
 ]
