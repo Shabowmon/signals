@@ -1,5 +1,29 @@
-// Signals data — generated 2026-12-18 — 180 episodes (rolling 3 months)
+// Signals data — generated 2026-12-19 — 180 episodes (rolling 3 months)
 [
+ {
+  "date": "2026-12-19",
+  "source": "Planet Money",
+  "title": "Beware: the skincare sales trap",
+  "verdict": "RISK",
+  "bullets": [
+   "Aggressive kiosk sales operations target elderly consumers in malls, sometimes charging tens of thousands of dollars for unwanted skincare products.",
+   "The underground industry utilizes high-pressure tactics, complex corporate layers, and allegedly ties into broader financial crimes like money laundering.",
+   "Vulnerable shoppers and their families risk significant financial loss immediately due to non-refundable purchases and coercive sales techniques."
+  ],
+  "url": "https://www.npr.org/2026/12/18/nx-s1-6084341/voupre-skincare-predatory-salespeople-warning"
+ },
+ {
+  "date": "2026-12-19",
+  "source": "Up First",
+  "title": "An FAA Whistleblower, AI Chips Smuggled to China, Amazon in NYC",
+  "verdict": "RISK",
+  "bullets": [
+   "FAA whistleblower raises serious safety concerns regarding newly implemented AI-enhanced air traffic control software.",
+   "Ongoing enforcement challenges around AI chip exports to China highlight potential regulatory blind spots for tech supply chains.",
+   "New York City delivery regulations may increase operational costs for logistics providers, impacting delivery workers and consumer prices over the next year."
+  ],
+  "url": "https://www.npr.org/2026/12/19/nx-s1-6085180/an-faa-whistleblower-ai-chips-smuggled-to-china-amazon-in-nyc"
+ },
  {
   "date": "2026-12-18",
   "source": "Up First",
@@ -2131,30 +2155,6 @@
    "~3 million private business owners averaging ~$25M in wealth — 'Main Street Millionaires' hiding behind post-1986 tax-code complexity.",
    "The rise of pass-throughs tracks the rise in measured inequality; the nation's dentists collectively out-earn the NFL.",
    "Money angle: wealth-concentration mechanics and the two-tier AI economy (owners vs. displaced workers)."
-  ],
-  "url": "https://www.tapesearch.com/podcast/odd-lots/1056200096"
- },
- {
-  "date": "2026-09-17",
-  "source": "Up First",
-  "title": "Fed Raises Interest Rates, Iran War and Oil Prices, EU-Canada Alliance",
-  "verdict": "RISK",
-  "bullets": [
-   "The Federal Reserve raised interest rates to combat stubborn inflation under new Chair Kevin Warsh, clashing with the administration.",
-   "Ongoing conflict involving Iran and attacks on Saudi infrastructure are driving up global fuel and oil prices.",
-   "Borrowers face higher debt servicing costs immediately, while consumers absorb elevated energy prices over the coming months."
-  ],
-  "url": "https://www.npr.org/2026/09/17/nx-s1-5972566/fed-raises-interest-rates-iran-war-and-oil-prices-eu-canada-alliance"
- },
- {
-  "date": "2026-09-17",
-  "source": "Odd Lots",
-  "title": "What Francis Fukuyama Is Seeing at 'The End of History'",
-  "verdict": "NONE",
-  "bullets": [
-   "Fukuyama revisits 'The End of History' amid AI change and liberal democracy's electoral defeats; how the internet fuels the listlessness he diagnosed.",
-   "Political theory and intellectual history — no markets, companies, or policy mechanics at an investable level.",
-   "Interesting, not actionable — honest none."
   ],
   "url": "https://www.tapesearch.com/podcast/odd-lots/1056200096"
  }
