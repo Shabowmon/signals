@@ -1,5 +1,41 @@
-// Signals data — generated 2026-12-19 — 180 episodes (rolling 3 months)
+// Signals data — generated 2026-12-21 — 178 episodes (rolling 3 months)
 [
+ {
+  "date": "2026-12-21",
+  "source": "Up First",
+  "title": "Trump Lame-Duck President, Senate Wraps Up The Year, Violent Protests In Israel",
+  "verdict": "NONE",
+  "bullets": [
+   "The episode covers political developments including Trump's lame-duck status, Senate confirmation tallies, and violent protests in Israel.",
+   "It lacks actionable financial takeaways or specific economic catalysts for individual wealth management.",
+   "No direct money angle exists for ordinary listeners regarding these political news items."
+  ],
+  "url": "https://www.npr.org/2026/12/21/nx-s1-6087669/trump-lame-duck-president-senate-wraps-up-the-year-violent-protests-in-israel"
+ },
+ {
+  "date": "2026-12-21",
+  "source": "Odd Lots",
+  "title": "Adam Tooze on the 20th Anniversary of Wages of Destruction",
+  "verdict": "THEME",
+  "bullets": [
+   "Discussion covers the 20th anniversary of Adam Tooze's influential book on the Nazi economy, 'Wages of Destruction'.",
+   "Explores how modern technologies like LLMs, social media, and search engines have transformed historical research and academic writing.",
+   "Industrial analysts and macro investors monitor how structural technological shifts continuously reshape traditional manufacturing and academic productivity over the long term."
+  ],
+  "url": "https://omny.fm/shows/odd-lots/adam-tooze-on-the-20th-anniversary-of-wages-of-destruction"
+ },
+ {
+  "date": "2026-12-20",
+  "source": "Up First",
+  "title": "Trump’s billion-dollar National Guard deployments",
+  "verdict": "RISK",
+  "bullets": [
+   "Federal National Guard deployments across multiple U.S. cities have already cost taxpayers over one billion dollars.",
+   "The expanded use of military personnel in domestic law enforcement raises concerns over governance and civil liberties.",
+   "Taxpayers bear the ongoing fiscal burden of these expensive deployments, potentially driving up public spending and straining municipal budgets over the next year."
+  ],
+  "url": "https://www.npr.org/2026/12/20/nx-s1-6085198/trumps-billion-dollar-national-guard-deployments"
+ },
  {
   "date": "2026-12-19",
   "source": "Planet Money",
@@ -2097,65 +2133,5 @@
    "Listeners gain no concrete financial insights, actionable opportunities, or specific wealth risks from this introductory teaser."
   ],
   "url": "https://omny.fm/shows/odd-lots/introducing-bloomberg-money"
- },
- {
-  "date": "2026-09-19",
-  "source": "Up First",
-  "title": "Trump Bans Media from White House, Europe on High Alert, College Sports Bill",
-  "verdict": "NONE",
-  "bullets": [
-   "President Trump bans several major news organizations from the White House.",
-   "European leaders express concern over potential broader Russian military aggression.",
-   "The episode discusses general geopolitical and political news with no direct personal finance actions."
-  ],
-  "url": "https://www.npr.org/2026/09/19/nx-s1-5974159/trump-bans-media-from-white-house-europe-on-high-alert-college-sports-bill"
- },
- {
-  "date": "2026-09-19",
-  "source": "Odd Lots",
-  "title": "A Goldman M&A Banker Helped Bring the Olympics to Los Angeles",
-  "verdict": "THEME",
-  "bullets": [
-   "Goldman's M&A co-head: record big-deal volumes 'as companies scramble to compete with AI' — explicit parallels to the early-2000s TMT era.",
-   "LA 2028: privately funded, no new venues, 15M tickets (half already sold at premium prices); NBC rights locked through 2036 at $1.5B+ per Games.",
-   "Money angle: record AI-driven M&A + TMT-bubble parallels = late-cycle flavor worth noting."
-  ],
-  "url": "https://podscripts.co/podcasts/odd-lots/a-goldman-ma-banker-helped-bring-the-olympics-to-los-angeles"
- },
- {
-  "date": "2026-09-18",
-  "source": "Planet Money",
-  "title": "The Domino’s Pizza Tracker Theory of Everything",
-  "verdict": "NONE",
-  "bullets": [
-   "Explores the history and cultural impact of the Domino's Pizza Tracker on modern consumer software design.",
-   "Discusses how real-time tracking has evolved from transparent updates into deceptive UX dark patterns across various industries.",
-   "No direct financial opportunity, risk, or actionable investment angle is presented for ordinary consumers."
-  ],
-  "url": "https://www.npr.org/2026/09/18/nx-s1-5974101/dominos-pizza-tracker-labor-illusion"
- },
- {
-  "date": "2026-09-18",
-  "source": "Up First",
-  "title": "Kennedy Center Demolition Threat, Trump's Troubles, Poland Warns Of Russian Attacks",
-  "verdict": "RISK",
-  "bullets": [
-   "Federal decisions and Fed rate hikes conflict with the administration, creating broader economic and market policy uncertainty.",
-   "Geopolitical tensions escalate as Poland warns of potential Russian hybrid attacks on European infrastructure.",
-   "Investors face rising macroeconomic volatility and geopolitical instability, which could trigger market pullbacks over the coming months."
-  ],
-  "url": "https://www.npr.org/2026/09/18/nx-s1-5973805/kennedy-center-demolition-threat-trumps-troubles-poland-warns-of-russian-attacks"
- },
- {
-  "date": "2026-09-18",
-  "source": "Odd Lots",
-  "title": "There's a Mind-Boggling Number of Rich People in America",
-  "verdict": "THEME",
-  "bullets": [
-   "~3 million private business owners averaging ~$25M in wealth — 'Main Street Millionaires' hiding behind post-1986 tax-code complexity.",
-   "The rise of pass-throughs tracks the rise in measured inequality; the nation's dentists collectively out-earn the NFL.",
-   "Money angle: wealth-concentration mechanics and the two-tier AI economy (owners vs. displaced workers)."
-  ],
-  "url": "https://www.tapesearch.com/podcast/odd-lots/1056200096"
  }
 ]
