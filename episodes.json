@@ -1,5 +1,17 @@
-// Signals data — generated 2026-12-21 — 178 episodes (rolling 3 months)
+// Signals data — generated 2026-12-22 — 177 episodes (rolling 3 months)
 [
+ {
+  "date": "2026-12-22",
+  "source": "Up First",
+  "title": "Christmas Storm, Eisenkot Meets With Trump, Subsidies For Stay-At-Home Parents",
+  "verdict": "OPPORTUNITY",
+  "bullets": [
+   "The Trump administration is proposing an expansion of childcare subsidies to include married, stay-at-home parents.",
+   "Critics point out that existing federal childcare programs face severe underfunding issues, raising questions about implementation.",
+   "Married stay-at-home parents could gain direct financial support if the proposed subsidy policy passes and takes effect over the coming year."
+  ],
+  "url": "https://www.npr.org/2026/12/22/nx-s1-6088649/christmas-storm-eisenkot-meets-with-trump-subsidies-for-stay-at-home-parents"
+ },
  {
   "date": "2026-12-21",
   "source": "Up First",
@@ -2109,29 +2121,5 @@
    "Money angle: reindustrialization is real at the company level — but the featured companies are private. Theme, not a pick."
   ],
   "url": "https://podscripts.co/podcasts/odd-lots/how-la-is-quietly-becoming-americas-new-industrial-tech-hub"
- },
- {
-  "date": "2026-09-20",
-  "source": "Up First",
-  "title": "An American journalist missing in Syria: what happened?",
-  "verdict": "NONE",
-  "bullets": [
-   "This episode investigates the disappearance of American journalist Austin Tice in Syria.",
-   "The story focuses on a fourteen-year-old missing-person case and high-level diplomatic mysteries.",
-   "There is no direct financial impact, investment opportunity, risk, or money angle for listeners."
-  ],
-  "url": "https://www.npr.org/2026/09/20/nx-s1-5973326/an-american-journalist-missing-in-syria-what-happened"
- },
- {
-  "date": "2026-09-20",
-  "source": "Odd Lots",
-  "title": "Introducing: Bloomberg Money",
-  "verdict": "NONE",
-  "bullets": [
-   "This episode is a promotional trailer introducing a new podcast series.",
-   "It outlines the general coverage areas of the upcoming show without deep analysis.",
-   "Listeners gain no concrete financial insights, actionable opportunities, or specific wealth risks from this introductory teaser."
-  ],
-  "url": "https://omny.fm/shows/odd-lots/introducing-bloomberg-money"
  }
 ]
