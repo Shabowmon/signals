@@ -1,5 +1,29 @@
-// Signals data — generated 2026-12-22 — 177 episodes (rolling 3 months)
+// Signals data — generated 2026-12-23 — 177 episodes (rolling 3 months)
 [
+ {
+  "date": "2026-12-23",
+  "source": "Planet Money",
+  "title": "The Santa Suit (update)",
+  "verdict": "RISK",
+  "bullets": [
+   "Tariffs and custom classification disputes fundamentally reshape supply chain strategies and drive up operational costs for retail businesses.",
+   "Companies increasingly rely on legal maneuvers and loopholes to navigate complex import duties and avoid severe tax penalties.",
+   "Retail consumers lose as businesses pass the rising costs of tariffs and compliance maneuvers directly onto everyday goods, starting immediately."
+  ],
+  "url": "https://www.npr.org/2026/12/23/nx-s1-6089160/the-santa-suit-update"
+ },
+ {
+  "date": "2026-12-23",
+  "source": "Up First",
+  "title": "Trump-Eisenkot Meeting, Trump's Red Cross HQ Sale, Holiday Travel Disruptions",
+  "verdict": "RISK",
+  "bullets": [
+   "A major winter storm is threatening widespread holiday travel disruptions across the United States.",
+   "Airlines face operational bottlenecks while consumers cope with sharply higher airfares despite the delays.",
+   "Travelers risk losing money on non-refundable holiday plans and incurring extra lodging costs during the current storm week."
+  ],
+  "url": "https://www.npr.org/2026/12/23/nx-s1-6089894/trump-eisenkot-meeting-trumps-red-cross-hq-sale-holiday-travel-disruptions"
+ },
  {
   "date": "2026-12-22",
   "source": "Up First",
@@ -2097,29 +2121,5 @@
    "Media investors and advertisers watch structural sector shifts closely over the coming months to assess pricing power."
   ],
   "url": "https://www.npr.org/2026/09/22/nx-s1-5977558/news-outlets-protest-trumps-media-bans-trump-at-unga-paramount-merger-settlement"
- },
- {
-  "date": "2026-09-21",
-  "source": "Up First",
-  "title": "UN General Assembly Week, Trump's Triumphal Arch, Air Traffic Control AI",
-  "verdict": "NONE",
-  "bullets": [
-   "World leaders gather at the UN General Assembly to address escalating tensions from the ongoing war between the U.S. and Iran.",
-   "Legal and political battles unfold domestically over President Trump's proposed triumphal arch memorial and White House media bans.",
-   "The topics discussed are geopolitical and political news with no direct, actionable money angle for personal wealth building or risk management."
-  ],
-  "url": "https://www.npr.org/2026/09/21/nx-s1-5976010/un-general-assembly-week-trumps-triumphal-arch-air-traffic-control-ai"
- },
- {
-  "date": "2026-09-21",
-  "source": "Odd Lots",
-  "title": "How LA Is Quietly Becoming America's New Industrial Tech Hub",
-  "verdict": "THEME",
-  "bullets": [
-   "Hadrian's 'Foxconn to every defense prime': autonomous contract manufacturing; the bottleneck is software engineering, not robots.",
-   "South Bay/Orange County cluster: ex-SpaceX founders, nuclear, drones, Anduril, 3D printing; vicious talent wars.",
-   "Money angle: reindustrialization is real at the company level — but the featured companies are private. Theme, not a pick."
-  ],
-  "url": "https://podscripts.co/podcasts/odd-lots/how-la-is-quietly-becoming-americas-new-industrial-tech-hub"
  }
 ]
