@@ -1,5 +1,29 @@
-// Signals data — generated 2026-12-23 — 177 episodes (rolling 3 months)
+// Signals data — generated 2026-12-24 — 178 episodes (rolling 3 months)
 [
+ {
+  "date": "2026-12-24",
+  "source": "Up First",
+  "title": "Christmas Eve Travel Challenges, 2026 Holiday Spending, Ukraine Christmas Ceasefire",
+  "verdict": "RISK",
+  "bullets": [
+   "Holiday spending has crossed one trillion dollars, driven by acceleration in inflation.",
+   "Consumer spending is currently outpacing income growth, pointing toward rising household debt.",
+   "Everyday consumers lose purchasing power and accumulate credit card debt throughout the winter shopping season."
+  ],
+  "url": "https://www.npr.org/2026/12/24/nx-s1-6091106/christmas-eve-travel-challenges-2026-holiday-spending-ukraine-christmas-ceasefire"
+ },
+ {
+  "date": "2026-12-24",
+  "source": "Odd Lots",
+  "title": "How Pablo Torre Transformed Sports Media",
+  "verdict": "THEME",
+  "bullets": [
+   "Investigative journalism is shifting to independent video podcast formats that monetize deep-dive reporting directly.",
+   "Niche investigative content can uncover complex financial malfeasance in private credit, sports, and alternative assets.",
+   "Independent creators and niche subscription platforms gain subscriber revenue, while traditional legacy media loses audience share over the next 2 to 5 years."
+  ],
+  "url": "https://omny.fm/shows/odd-lots/how-pablo-torre-transformed-sports-media"
+ },
  {
   "date": "2026-12-23",
   "source": "Planet Money",
@@ -2109,17 +2133,5 @@
    "No direct money impact is identified for ordinary people regarding income, investments, or expenses in the immediate term."
   ],
   "url": "https://www.npr.org/2026/09/23/nx-s1-5978592/us-and-iran-talk-at-unga-poll-shows-dems-lead-midterm-white-house-media-ban-lawsuit"
- },
- {
-  "date": "2026-09-22",
-  "source": "Up First",
-  "title": "News Outlets Protest Trump's Media Bans, Trump At UNGA, Paramount Merger Settlement",
-  "verdict": "THEME",
-  "bullets": [
-   "Paramount agrees to antitrust concessions for its massive $111 billion bid for Warner Bros. Discovery.",
-   "Media industry consolidation continues as traditional networks navigate financial pressures and legal hurdles.",
-   "Media investors and advertisers watch structural sector shifts closely over the coming months to assess pricing power."
-  ],
-  "url": "https://www.npr.org/2026/09/22/nx-s1-5977558/news-outlets-protest-trumps-media-bans-trump-at-unga-paramount-merger-settlement"
  }
 ]
