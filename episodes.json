@@ -1,5 +1,29 @@
-// Signals data — generated 2026-12-24 — 178 episodes (rolling 3 months)
+// Signals data — generated 2026-12-25 — 178 episodes (rolling 3 months)
 [
+ {
+  "date": "2026-12-25",
+  "source": "Up First",
+  "title": "Christmas Storm Clears, US-China Extend Trade Truce, Winter Viruses Surge",
+  "verdict": "RISK",
+  "bullets": [
+   "The US and China have extended their trade truce for six months, while Congress pushes further restrictions on advanced AI chip exports to China.",
+   "A surge in winter respiratory viruses threatens healthcare capacity and potential productivity losses.",
+   "Tech investors and semiconductor supply chain stakeholders face near-term volatility as export restrictions loom over the extended trade truce window."
+  ],
+  "url": "https://www.npr.org/2026/12/25/nx-s1-6091887/christmas-storm-clears-us-china-extend-trade-truce-winter-viruses-surge"
+ },
+ {
+  "date": "2026-12-25",
+  "source": "Odd Lots",
+  "title": "Danny Meyer on What It Takes to Scale a Restaurant",
+  "verdict": "NONE",
+  "bullets": [
+   "Danny Meyer discusses the ups and downs of scaling restaurants and building enduring hospitality cultures over four decades.",
+   "The conversation covers historical challenges like the Great Recession and strategies for international sourcing.",
+   "The episode lacks a concrete financial opportunity, risk, or actionable money angle for ordinary investors."
+  ],
+  "url": "https://omny.fm/shows/odd-lots/danny-meyer-on-what-it-takes-to-scale-a-restaurant"
+ },
  {
   "date": "2026-12-24",
   "source": "Up First",
@@ -2109,29 +2133,5 @@
    "Money angle: AI hollowing out creative/marketing employment from the inside — the labor-displacement theme, same pattern as AI-written code."
   ],
   "url": "https://podscripts.co/podcasts/odd-lots/ai-is-upending-the-lives-of-people-who-do-social-media-professionally"
- },
- {
-  "date": "2026-09-23",
-  "source": "Planet Money",
-  "title": "Is our national debt finally too much? (update)",
-  "verdict": "RISK",
-  "bullets": [
-   "The US national debt has reached $40 trillion alongside persistently higher interest rates.",
-   "High debt loads and elevated borrowing costs threaten future economic stability and fiscal policy flexibility.",
-   "Taxpayers and bondholders face long-term risks of higher taxes, inflation, or reduced public spending as debt servicing costs mount over the next decade."
-  ],
-  "url": "https://www.npr.org/2026/09/23/nx-s1-5978114/national-debt-rogoff-dynan-red-line"
- },
- {
-  "date": "2026-09-23",
-  "source": "Up First",
-  "title": "US And Iran Talk At UNGA, Poll Shows Dems Lead Midterm, White House Media Ban Lawsuit",
-  "verdict": "NONE",
-  "bullets": [
-   "The episode covers geopolitical tensions between the US and Iran, US midterm polling data, and a media lawsuit against the White House.",
-   "These news topics involve diplomacy, electoral politics, and First Amendment litigation without a direct personal finance angle.",
-   "No direct money impact is identified for ordinary people regarding income, investments, or expenses in the immediate term."
-  ],
-  "url": "https://www.npr.org/2026/09/23/nx-s1-5978592/us-and-iran-talk-at-unga-poll-shows-dems-lead-midterm-white-house-media-ban-lawsuit"
  }
 ]
