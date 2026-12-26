@@ -1,5 +1,29 @@
-// Signals data — generated 2026-12-25 — 178 episodes (rolling 3 months)
+// Signals data — generated 2026-12-26 — 177 episodes (rolling 3 months)
 [
+ {
+  "date": "2026-12-26",
+  "source": "Up First",
+  "title": "Congress Wraps Up, Education Department Future, Presidential Primaries Lookahead",
+  "verdict": "RISK",
+  "bullets": [
+   "The 119th Congress passed the Export Controls Modernization Act, affecting international trade compliance and regulatory costs for certain businesses.",
+   "Lawmakers plan to restructure the U.S. Department of Education, potentially disrupting federal funding and student loan management.",
+   "Regulatory shifts and federal restructuring could impact contractors and education sector participants over the next one to two years."
+  ],
+  "url": "https://www.npr.org/2026/12/26/nx-s1-6091303/congress-wraps-up-education-department-future-presidential-primaries-lookahead"
+ },
+ {
+  "date": "2026-12-25",
+  "source": "Planet Money",
+  "title": "The most economic holiday movie (Classic)",
+  "verdict": "NONE",
+  "bullets": [
+   "This episode features a lighthearted economic analysis of the classic holiday film 'It's A Wonderful Life'.",
+   "Discussions cover historical topics like copyright lapses, CPI adjustments, and the function of Building and Loan associations.",
+   "There is no direct money-making opportunity, actionable financial risk, or structural investment theme for listeners to act on."
+  ],
+  "url": "https://www.npr.org/2026/12/25/nx-s1-6090506/wonderful-life-bank-run-movie-club"
+ },
  {
   "date": "2026-12-25",
   "source": "Up First",
@@ -2097,41 +2121,5 @@
    "Money angle: a data point on AI-era white-collar displacement; creative-labor markets under structural pressure."
   ],
   "url": "https://www.tapesearch.com/podcast/odd-lots/1056200096"
- },
- {
-  "date": "2026-09-24",
-  "source": "Up First",
-  "title": "Tucker Carlson on his MAGA split and Trump's 'nihilism' | NPR's Newsmakers",
-  "verdict": "NONE",
-  "bullets": [
-   "The episode focuses on Tucker Carlson's political views, his split with Donald Trump, and foreign policy debates regarding Iran and Israel.",
-   "Discussion centers on domestic political alignments, accusations of antisemitism, and potential third-party movements.",
-   "There is no direct personal finance angle, actionable wealth opportunity, or tangible financial risk for listeners."
-  ],
-  "url": "ebaeecdc-c3f9-4ece-9795-a16ab7c04964"
- },
- {
-  "date": "2026-09-24",
-  "source": "Up First",
-  "title": "Court Temporarily Blocks Media Ban, Trump-Xi White House Meeting, UNGA Diplomacy",
-  "verdict": "THEME",
-  "bullets": [
-   "US-China talks cover high-stakes issues like artificial intelligence and trade.",
-   "Geopolitical friction at the UN involves Russia, Ukraine, Iran, and Venezuela.",
-   "Global technology and trade policies shift, creating long-term structural uncertainty for multinational investors over the next decade."
-  ],
-  "url": "https://www.npr.org/2026/09/24/nx-s1-5979585/court-temporarily-blocks-media-ban-trump-xi-white-house-meeting-unga-diplomacy"
- },
- {
-  "date": "2026-09-24",
-  "source": "Odd Lots",
-  "title": "AI Is Upending the Lives of People Who Do Social Media Professionally",
-  "verdict": "THEME",
-  "bullets": [
-   "Bosses now outsource gut instinct to AI ('is this meme funny, Claude?') — 'demoralizing as hell'; no training or guardrails.",
-   "Who's exposed: how-to/authority creators ('why trust a YouTuber over AI to fix your dishwasher?'); opinion creators are more defensible.",
-   "Money angle: AI hollowing out creative/marketing employment from the inside — the labor-displacement theme, same pattern as AI-written code."
-  ],
-  "url": "https://podscripts.co/podcasts/odd-lots/ai-is-upending-the-lives-of-people-who-do-social-media-professionally"
  }
 ]
