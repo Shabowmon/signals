@@ -1,5 +1,17 @@
-// Signals data — generated 2026-12-26 — 177 episodes (rolling 3 months)
+// Signals data — generated 2026-12-27 — 175 episodes (rolling 3 months)
 [
+ {
+  "date": "2026-12-27",
+  "source": "Up First",
+  "title": "Why trying an old goal may be the secret to success",
+  "verdict": "NONE",
+  "bullets": [
+   "The episode focuses on self-improvement strategies, specifically revisiting past unachieved goals for the new year.",
+   "It features practical advice and a personal test from NPR’s Life Kit series to reframe failure.",
+   "There is no direct connection to personal finance, investments, or economic trends."
+  ],
+  "url": "https://www.npr.org/2026/12/27/nx-s1-6090060/why-revisiting-old-goals-works-better-than-new-years-resolutions"
+ },
  {
   "date": "2026-12-26",
   "source": "Up First",
@@ -2085,41 +2097,5 @@
    "Homebuyers and current adjustable-rate borrowers lose as higher monthly housing costs take effect immediately."
   ],
   "url": "https://www.npr.org/2026/09/26/nx-s1-5981231/powerful-storms-hit-the-us-supreme-court-rejects-missouri-maps-mortgage-rates-rise"
- },
- {
-  "date": "2026-09-25",
-  "source": "Planet Money",
-  "title": "Middlegarchs are the new Oligarchs",
-  "verdict": "THEME",
-  "bullets": [
-   "A growing class of wealthy Main Street business owners, termed 'middlegarchs,' now rival Silicon Valley billionaires in total accumulated wealth.",
-   "These stealthy millionaires control mundane industries like car dealerships and local manufacturing, quietly influencing regional economic policy.",
-   "Local business owners and policy lobbyists gain through favorable tax laws and pricing power, while everyday consumers lose via higher prices over the coming decade."
-  ],
-  "url": "https://www.npr.org/2026/09/25/nx-s1-5981194/stealthy-wealthy-everywhere-millionaires-pass-through"
- },
- {
-  "date": "2026-09-25",
-  "source": "Up First",
-  "title": "Trump-Xi Summit, White House Media Ban Update, Netanyahu's UN Speech",
-  "verdict": "OPPORTUNITY",
-  "bullets": [
-   "President Trump and China's leader Xi Jinping extend their existing tariff truce by an additional two months.",
-   "The temporary extension prevents immediate escalations that could disrupt global supply chains and consumer goods pricing.",
-   "Importers and multinational retailers gain a brief two-month window to manage inventory before potential tariff hikes hit."
-  ],
-  "url": "https://www.npr.org/2026/09/25/nx-s1-5981014/trump-xi-summit-white-house-media-ban-update-netanyahus-un-speech"
- },
- {
-  "date": "2026-09-25",
-  "source": "Odd Lots",
-  "title": "Hollywood Was Cooked Before AI, and Now It's Only Getting Worse",
-  "verdict": "THEME",
-  "bullets": [
-   "Hollywood's decline predates AI — writers earning less, fewer LA shoots, sliding since the pandemic; AI is an accelerant, not the cause.",
-   "Consolidation is the industry's response (Paramount settling suits, clearing the Warner Bros. deal).",
-   "Money angle: a data point on AI-era white-collar displacement; creative-labor markets under structural pressure."
-  ],
-  "url": "https://www.tapesearch.com/podcast/odd-lots/1056200096"
  }
 ]
