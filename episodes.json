@@ -1,5 +1,29 @@
-// Signals data — generated 2026-12-27 — 175 episodes (rolling 3 months)
+// Signals data — generated 2026-12-28 — 176 episodes (rolling 3 months)
 [
+ {
+  "date": "2026-12-28",
+  "source": "Up First",
+  "title": "Strikes in Cuba, Charges Against Megaspeed, Israel’s Violent Protests",
+  "verdict": "RISK",
+  "bullets": [
+   "Singapore criminal charges against Megaspeed highlight growing legal risks and regulatory scrutiny surrounding global AI hardware supply chains.",
+   "Geopolitical tensions escalate following U.S. military strikes in Cuba, introducing regional instability and energy supply concerns.",
+   "Tech investors and AI chip suppliers face increased volatility and potential compliance costs as international enforcement intensifies over the coming months."
+  ],
+  "url": "https://www.npr.org/2026/12/28/nx-s1-6093823/strikes-in-cuba-charges-against-megaspeed-israels-violent-protests"
+ },
+ {
+  "date": "2026-12-28",
+  "source": "Odd Lots",
+  "title": "Why We're Still Learning From Perry Mehrling (1959-2026)",
+  "verdict": "NONE",
+  "bullets": [
+   "This episode is a tribute and memorial celebrating the life and economic teachings of the late economist Perry Mehrling.",
+   "Guests discuss his influential perspectives on monetary economics, banking history, and the central role of money.",
+   "There are no actionable financial insights, market opportunities, or specific economic risks discussed in this memorial episode."
+  ],
+  "url": "https://omny.fm/shows/odd-lots/why-were-still-learning-from-perry-mehrling-1959-2026"
+ },
  {
   "date": "2026-12-27",
   "source": "Up First",
@@ -2085,17 +2109,5 @@
    "Contains no direct financial implications, market trends, or personal money management angles for listeners."
   ],
   "url": "https://www.npr.org/2026/09/27/nx-s1-5981134/can-clergy-candidates-help-democrats-win-in-red-states"
- },
- {
-  "date": "2026-09-26",
-  "source": "Up First",
-  "title": "Powerful storms hit the US, Supreme Court Rejects Missouri Maps, Mortgage Rates Rise",
-  "verdict": "RISK",
-  "bullets": [
-   "Mortgage rates and bond yields are rising, increasing overall borrowing costs for consumers and the government.",
-   "Severe weather events in Hawaii and the Northeastern U.S. threaten property and regional economic activity.",
-   "Homebuyers and current adjustable-rate borrowers lose as higher monthly housing costs take effect immediately."
-  ],
-  "url": "https://www.npr.org/2026/09/26/nx-s1-5981231/powerful-storms-hit-the-us-supreme-court-rejects-missouri-maps-mortgage-rates-rise"
  }
 ]
