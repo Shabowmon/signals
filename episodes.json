@@ -1,5 +1,17 @@
-// Signals data — generated 2026-12-28 — 176 episodes (rolling 3 months)
+// Signals data — generated 2026-12-29 — 176 episodes (rolling 3 months)
 [
+ {
+  "date": "2026-12-29",
+  "source": "Up First",
+  "title": "Trump Defends Attack On Cuba, Cuba Cuts Diplomatic Ties, Cubans React To Strikes",
+  "verdict": "RISK",
+  "bullets": [
+   "President Trump defends recent military strikes against Cuba, citing national security threats.",
+   "Cuba has officially cut diplomatic ties with Washington and expelled American diplomats.",
+   "Geopolitical escalation in the Caribbean increases regional instability and potential oil market volatility, threatening supply chains and investor portfolios over the coming months."
+  ],
+  "url": "https://www.npr.org/2026/12/29/nx-s1-6095011/trump-defends-attack-on-cuba-cuba-cuts-diplomatic-ties-cubans-react-to-strikes"
+ },
  {
   "date": "2026-12-28",
   "source": "Up First",
@@ -2097,17 +2109,5 @@
    "Money angle: permitting dysfunction as a structural housing-supply constraint — theme, not a trade."
   ],
   "url": "https://www.tapesearch.com/podcast/odd-lots/1056200096"
- },
- {
-  "date": "2026-09-27",
-  "source": "Up First",
-  "title": "Can clergy candidates help Democrats win in red states?",
-  "verdict": "NONE",
-  "bullets": [
-   "Discusses political strategy involving clergy members running as Democrats in conservative states.",
-   "Focuses on voter demographics and party coalition building in upcoming congressional races.",
-   "Contains no direct financial implications, market trends, or personal money management angles for listeners."
-  ],
-  "url": "https://www.npr.org/2026/09/27/nx-s1-5981134/can-clergy-candidates-help-democrats-win-in-red-states"
  }
 ]
