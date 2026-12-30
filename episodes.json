@@ -1,5 +1,29 @@
-// Signals data — generated 2026-12-29 — 176 episodes (rolling 3 months)
+// Signals data — generated 2026-12-30 — 175 episodes (rolling 3 months)
 [
+ {
+  "date": "2026-12-30",
+  "source": "Planet Money",
+  "title": "The Rest of the Story, 2026",
+  "verdict": "NONE",
+  "bullets": [
+   "This episode provides year-end follow-ups and updates on past Planet Money stories.",
+   "Segments cover miscellaneous past topics including academic scandals, historical show anecdotes, and quirky reporting updates.",
+   "No actionable financial insights, market risks, or wealth-building opportunities are discussed for listeners."
+  ],
+  "url": "https://www.npr.org/2026/12/30/nx-s1-6095514/dan-ariely-epstein-ken-jouppi-supreme-court-helium-shortage"
+ },
+ {
+  "date": "2026-12-30",
+  "source": "Up First",
+  "title": "Trump’s Case For Attacking Cuba, UN Meeting On Cuba Strikes, Future Of TPS",
+  "verdict": "RISK",
+  "bullets": [
+   "US military strikes against Cuba face severe international pushback and congressional scrutiny.",
+   "Roughly one million immigrants face the imminent loss of Temporary Protected Status.",
+   "Immigrants losing TPS status risk sudden job displacement and income loss, impacting dependent households over the coming months."
+  ],
+  "url": "https://www.npr.org/2026/12/30/nx-s1-6095995/trumps-case-for-attacking-cuba-un-meeting-on-cuba-strikes-future-of-tps"
+ },
  {
   "date": "2026-12-29",
   "source": "Up First",
@@ -2074,40 +2098,5 @@
    "Money angle: near-term margin relief vs. long-term EV competitiveness loss — a warning flag for US auto equities."
   ],
   "url": "https://podscripts.co/podcasts/up-first-from-npr/uk-terror-plot-investigation-trumps-fuel-efficiency-rollback-cornell-rape-case"
- },
- {
-  "date": "2026-09-28",
-  "source": "Up First",
-  "title": "Trump Rejects Iran's Ceasefire, UK Foiled Plot Near US Base, Trump Press Corps Fight",
-  "verdict": "RISK",
-  "bullets": [
-   "President Trump rejected Iran's recent ceasefire proposal, leaving the timeline and resolution of the ongoing conflict uncertain.",
-   "British authorities foiled a potential security plot near a U.S. Air Force base, raising international threat levels.",
-   "Geopolitical escalation in the Middle East threatens global oil supply stability, which could drive up fuel costs for consumers over the coming months."
-  ],
-  "url": "https://www.npr.org/2026/09/28/nx-s1-5983296/trump-rejects-irans-ceasefire-uk-foiled-plot-on-us-base-trump-press-corps-fight"
- },
- {
-  "date": "2026-09-28",
-  "source": "Up First",
-  "title": "Trump Rejects Iran's Ceasefire, UK Foiled Plot On US Base, Trump Press Corps Fight",
-  "verdict": "RISK",
-  "bullets": [
-   "Trump rejected Iran's offer (a 7-day pause + Hormuz reopening for a lifted blockade and unfrozen funds); ~13M bbl/day moving through Hormuz vs. 15–17M prewar.",
-   "Seven months into the US-Israel war on Iran; sanctions are 'strangling' the Iranian economy.",
-   "Money angle: the Hormuz flow deficit is persistent oil-price and shipping-cost risk."
-  ]
- },
- {
-  "date": "2026-09-28",
-  "source": "Odd Lots",
-  "title": "Why Building a Crosswalk in LA Is Kafkaesque",
-  "verdict": "THEME",
-  "bullets": [
-   "LA real-estate panel: Kafkaesque permitting (a single crosswalk!), construction-component sourcing pain, and whether self-driving cars reshape the city.",
-   "Context: 7% mortgages forcing sellers to slash prices; AI data-center heat as a new urban problem.",
-   "Money angle: permitting dysfunction as a structural housing-supply constraint — theme, not a trade."
-  ],
-  "url": "https://www.tapesearch.com/podcast/odd-lots/1056200096"
  }
 ]
