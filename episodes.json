@@ -1,5 +1,29 @@
-// Signals data — generated 2026-12-30 — 175 episodes (rolling 3 months)
+// Signals data — generated 2026-12-31 — 176 episodes (rolling 3 months)
 [
+ {
+  "date": "2026-12-31",
+  "source": "Up First",
+  "title": "Cuba Cracks Down On Dissidents, Russia-Ukraine Ceasefire, California Storm",
+  "verdict": "NONE",
+  "bullets": [
+   "The episode covers international crackdowns, a temporary Russia-Ukraine ceasefire, and severe winter storms in California.",
+   "While the California storm causes local disruptions, the news items focus primarily on geopolitics, human rights, and weather events.",
+   "There are no direct personal finance strategies, macroeconomic money angles, or actionable financial opportunities discussed."
+  ],
+  "url": "https://www.npr.org/2026/12/31/nx-s1-6097211/cuba-cracks-down-on-dissidents-russia-ukraine-ceasefire-california-storm"
+ },
+ {
+  "date": "2026-12-31",
+  "source": "Odd Lots",
+  "title": "What Legendary Fed Watcher Lou Crandall Learned in His 44-Year Career",
+  "verdict": "NONE",
+  "bullets": [
+   "A retrospective interview with a retiring legendary Fed watcher covering decades of central banking history.",
+   "The discussion focuses on historical monetary policy, the evolution of money markets, and career reflections from the 1980s onward.",
+   "There is no direct money angle, actionable wealth opportunity, or near-term risk for ordinary investors discussed in this historical episode."
+  ],
+  "url": "https://omny.fm/shows/odd-lots/what-legendary-fed-watcher-lou-crandall-learned-in-his-44-year-career"
+ },
  {
   "date": "2026-12-30",
   "source": "Planet Money",
@@ -2086,17 +2110,5 @@
    "Firms are spending hundreds of billions on data centers; Huang called them 'super intelligence factories' reindustrializing the US.",
    "Money angle: lighter regulatory overhang is a tailwind for AI/big tech and the data-center value chain; local opposition is the project risk."
   ]
- },
- {
-  "date": "2026-09-29",
-  "source": "Up First",
-  "title": "UK Terror Plot Investigation, Trump's Fuel Efficiency Rollback, Cornell Rape Case",
-  "verdict": "RISK",
-  "bullets": [
-   "CAFE rollback: the fleet target cut from ~50 mpg to ~35 mpg; the admin claims ~$1,300 off sticker prices.",
-   "The catch: >50% of vehicles sold in China were electric last year (30% in Europe) — the rollback risks US automakers 'getting left behind globally.'",
-   "Money angle: near-term margin relief vs. long-term EV competitiveness loss — a warning flag for US auto equities."
-  ],
-  "url": "https://podscripts.co/podcasts/up-first-from-npr/uk-terror-plot-investigation-trumps-fuel-efficiency-rollback-cornell-rape-case"
  }
 ]
