@@ -1,5 +1,29 @@
-// Signals data — generated 2026-12-31 — 176 episodes (rolling 3 months)
+// Signals data — generated 2027-01-01 — 176 episodes (rolling 3 months)
 [
+ {
+  "date": "2027-01-01",
+  "source": "Up First",
+  "title": "Trump Weighs New Strikes On Iran, Taiwan Pushes Back, Trump's DC Projects",
+  "verdict": "RISK",
+  "bullets": [
+   "Escalating US military actions against Iran and rising tensions with Taiwan threaten global trade and market stability.",
+   "Geopolitical conflict in key shipping lanes and semiconductor manufacturing hubs could spark sudden inflation and supply chain shocks.",
+   "Global investors and businesses face increased volatility and potential asset devaluation as geopolitical conflict risks escalate over the coming months."
+  ],
+  "url": "https://www.npr.org/2027/01/01/nx-s1-6098542/trump-weighs-new-strikes-on-iran-taiwan-pushes-back-trumps-dc-projects"
+ },
+ {
+  "date": "2027-01-01",
+  "source": "Odd Lots",
+  "title": "The Odd Lots 2026 AMA Episode",
+  "verdict": "NONE",
+  "bullets": [
+   "Hosts answer listener questions in a traditional New Year AMA episode.",
+   "Topics include over-hyped trends and potential subjects for the upcoming year.",
+   "No specific financial opportunities, risks, or actionable money angles are discussed."
+  ],
+  "url": "https://omny.fm/shows/odd-lots/the-odd-lots-2026-ama-episode"
+ },
  {
   "date": "2026-12-31",
   "source": "Up First",
@@ -2087,28 +2111,5 @@
    "Money angle: narrow breadth + single-factor bet + early credit stress = classic late-cycle fragility. Watch credit and earnings revisions, not index levels."
   ],
   "url": "https://podscripts.co/podcasts/odd-lots/everything-in-markets-is-now-moving-incredibly-fast"
- },
- {
-  "date": "2026-09-30",
-  "source": "Planet Money",
-  "title": "Who’s gonna pay for your Social Security?",
-  "verdict": "RISK",
-  "bullets": [
-   "Social Security faces a funding shortfall by 2032, threatening full benefit payments for future retirees.",
-   "Potential legislative fixes include raising taxes, altering retirement ages, or changing benefit calculation formulas.",
-   "Future retirees and taxpayers will likely face reduced benefits or higher tax burdens by the early 2030s."
-  ],
-  "url": "https://www.npr.org/2026/09/30/nx-s1-5985851/social-security-payment-solutions-retirees"
- },
- {
-  "date": "2026-09-30",
-  "source": "Up First",
-  "title": "Trump AI Summit, US Pulls Out Of Iraq, SCOTUS Third Country Deportations",
-  "verdict": "OPPORTUNITY",
-  "bullets": [
-   "White House AI summit: a voluntary 'Super Intelligence' accord signed by Anthropic, Google, Meta, OpenAI, Nvidia, and xAI — morally binding, not legally enforceable.",
-   "Firms are spending hundreds of billions on data centers; Huang called them 'super intelligence factories' reindustrializing the US.",
-   "Money angle: lighter regulatory overhang is a tailwind for AI/big tech and the data-center value chain; local opposition is the project risk."
-  ]
  }
 ]
