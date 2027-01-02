@@ -1,5 +1,29 @@
-// Signals data — generated 2027-01-01 — 176 episodes (rolling 3 months)
+// Signals data — generated 2027-01-02 — 176 episodes (rolling 3 months)
 [
+ {
+  "date": "2027-01-02",
+  "source": "Up First",
+  "title": "Major US and Israeli Strikes in Iran, Iran Retaliates, Southern California Flooding",
+  "verdict": "RISK",
+  "bullets": [
+   "Major U.S. and Israeli military strikes against Iran escalate geopolitical tensions in the Middle East.",
+   "Severe weather events across Southern California cause widespread flooding, landslides, and infrastructure disruption.",
+   "Investors and homeowners face potential risks from spiking energy costs, supply chain disruptions, and property damage over the coming weeks."
+  ],
+  "url": "https://www.npr.org/2027/01/02/nx-s1-6098690/major-us-and-israeli-strikes-in-iran-iran-retaliates-southern-california-flooding"
+ },
+ {
+  "date": "2027-01-01",
+  "source": "Planet Money",
+  "title": "AI is killing the web. What’s coming next?",
+  "verdict": "RISK",
+  "bullets": [
+   "AI-generated summaries are bypassing traditional search traffic, starving content-driven websites of ad revenue.",
+   "Publishers and e-commerce platforms struggle to monetize their data against aggressive AI web scrapers.",
+   "Digital content businesses and creators risk losing ad and referral income as user behavior shifts away from clicking through links over the next few years."
+  ],
+  "url": "https://www.npr.org/2027/01/01/nx-s1-6082857/ai-shopify-npr-reddit-search"
+ },
  {
   "date": "2027-01-01",
   "source": "Up First",
@@ -2087,29 +2111,5 @@
    "Timely: two wars hitting energy infrastructure; the G7 releasing up to 100M barrels."
   ],
   "url": "https://podscan.fm/podcasts/odd-lots-1"
- },
- {
-  "date": "2026-10-01",
-  "source": "Up First",
-  "title": "FlyDubai Midair Attack, Trump Midterm Campaigning, Hegseth Reshaping Military",
-  "verdict": "OPPORTUNITY",
-  "bullets": [
-   "New 4-star command for autonomous warfare + a Pentagon procurement overhaul, advised by Palmer Luckey and Elon Musk.",
-   "Trump touted a $15B Iowa steel plant and $54B of South Korean investment in Alaska LNG.",
-   "Money angle: a concrete defense-tech lead — unmanned systems and startups vs. primes; energy-capex announcements."
-  ],
-  "url": "https://podscripts.co/podcasts/up-first-from-npr/flydubai-midair-attack-trump-midterm-campaigning-hegseth-reshaping-military"
- },
- {
-  "date": "2026-10-01",
-  "source": "Odd Lots",
-  "title": "Everything in Markets Is Now Moving Incredibly Fast",
-  "verdict": "RISK",
-  "bullets": [
-   "Breadth is 'absolutely god-awful': the S&P is 0.5% off highs with only 51.2% of stocks above their 200-day — last seen the day after the dot-com peak.",
-   "The market is a single-factor AI bet: ~half of 2026 earnings growth from hyperscaler capex; Oracle flagged for elevated debt and rising CDS; the 10-yr above 5%.",
-   "Money angle: narrow breadth + single-factor bet + early credit stress = classic late-cycle fragility. Watch credit and earnings revisions, not index levels."
-  ],
-  "url": "https://podscripts.co/podcasts/odd-lots/everything-in-markets-is-now-moving-incredibly-fast"
  }
 ]
